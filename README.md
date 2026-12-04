@@ -23,6 +23,9 @@ wracają częściej. Do nauki jest ponad 430 struktur w dwóch działach:
 - **Struktury** — ćwiczenie, do której kości lub stawu należy dana struktura.
 - **Postępy** — co już umiesz, co trzeba powtórzyć, historia kolokwiów i seria dni nauki.
 
+Przycisk **Wygląd** w nagłówku: jasny albo ciemny motyw, kolor każdego działu (także własny), odcień tła,
+większy tekst i kolory przyjazne daltonistom. Ustawienia zapisują się w przeglądarce.
+
 ## Konto (nieobowiązkowe)
 
 Bez konta postępy zapisują się w przeglądarce na danym urządzeniu. Darmowe konto (nick, e-mail i hasło) daje:
@@ -44,6 +47,17 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - Konto możesz w każdej chwili usunąć (**Konto → Ustawienia → Usuń konto**) — razem z postępami, zdjęciem, pojedynkami i wpisem w rankingu.
 
 ## Co nowego
+
+**1.0.9**
+- Sprawdzona każda szpilka na wszystkich 101 rycinach: ponad 120 wskazuje teraz dokładnie swoją strukturę — nie jej brzeg, szew obok ani sąsiednią kość.
+- Linie szpilek nie zasłaniają już czubków innych szpilek.
+- Struktury niewidoczne na danym widoku są pytane tylko na rycinach, na których je widać.
+
+**1.0.8**
+- Panel „Wygląd”: motyw jasny lub ciemny, kolor każdego działu (z gotowych albo własny), odcień tła i większy tekst.
+- Kolory przyjazne daltonistom — dobra odpowiedź na niebiesko zamiast na zielono.
+- Na telefonie niższy nagłówek i wszystkie tryby w jednym rzędzie, więc rycina i pole odpowiedzi mieszczą się razem na ekranie.
+- Czytelniejsze etykiety (bez wersalików) i drobne poprawki kontrastu.
 
 **1.0.7**
 - Ostrzejsze ryciny — do dwóch razy wyższa rozdzielczość, drobne struktury są wyraźniejsze.
