@@ -31,7 +31,7 @@ Bez konta postępy zapisują się w przeglądarce na danym urządzeniu. Darmowe 
 - **profil** ze zdjęciem, postępem w obu działach i ostatnimi kolokwiami,
 - **ranking** — opanowane struktury, najlepsze kolokwium i seria dni, osobno dla kości i więzadeł,
 - **pojedynki na żywo** — 10 pytań w tym samym czasie co przeciwnik (7 z wyborem z czterech i 3 do wpisania po łacinie albo po angielsku);
-  przeciwnika wyzwiesz po nicku, prosto z rankingu, losowo albo linkiem wysłanym znajomemu.
+  przeciwnika wyzwiesz po nicku, prosto z rankingu, losowo albo linkiem wysłanym znajomemu; w trakcie możesz wysłać mu emotkę albo GIF-a.
 
 Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce same przeniosą się na konto.
 
@@ -44,6 +44,16 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - Konto możesz w każdej chwili usunąć (**Konto → Ustawienia → Usuń konto**) — razem z postępami, zdjęciem, pojedynkami i wpisem w rankingu.
 
 ## Co nowego
+
+**1.0.7**
+- Ostrzejsze ryciny — do dwóch razy wyższa rozdzielczość, drobne struktury są wyraźniejsze.
+- Tryb Struktury pokazuje pod łaciną nazwy po polsku albo po angielsku, zgodnie z wybranym językiem.
+- Pojedynki: ryciny wszystkich pytań wczytują się już podczas odliczania.
+- Nauka w dwóch kartach przeglądarki naraz nie kasuje już postępów.
+- Mocniejszy kontrast, lepsza obsługa czytników ekranu i klawiatury oraz drobne poprawki.
+
+**1.0.6**
+- Reakcje w pojedynkach: animowane emotki i GIF-y, także chwilę po końcu pojedynku; reakcje przeciwnika można wyciszyć.
 
 **1.0.5**
 - Nazwy po angielsku: opcje „po polsku i po angielsku” oraz „tylko po angielsku” w Szpilkach (wpisywanie, wybór z czterech, wskazywanie) i na Kolokwium.
@@ -68,14 +78,18 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 
 ## Ryciny i licencje
 
+- **Animowane emotki** w pojedynkach (pliki `img/emo_*.webp`): Noto Emoji Animation, © Google,
+  licencja [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); zmniejszone.
+- **GIF-y** w pojedynkach wyszukuje i dostarcza [GIPHY](https://giphy.com).
 - **Ryciny kości** — BodyParts3D / Anatomography, © The Database Center for Life Science, licencja
   [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en), przez
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Anatomography).
-  Ryciny przycięte, część przebarwiona; zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
+  Ryciny przycięte, część przebarwiona, część wyostrzona na podstawie oryginałów w wyższej rozdzielczości albo powiększona;
+  zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
   Dotyczy plików w `img/` bez przedrostka `lg_` i bez `_g` w nazwie.
 - **Ryciny Graya** — ryciny więzadeł (pliki `img/lg_*`) oraz ryciny kości opisane w aplikacji jako „rycina Graya”
-  (pliki z `_g` w nazwie, np. `img/sac_gl.jpg`, `img/fem_gb.jpg`): H. Gray, *Anatomy of the Human Body* (1918),
+  (pliki z `_g` w nazwie, np. `img/sac_gl.webp`, `img/fem_gb.webp`): H. Gray, *Anatomy of the Human Body* (1918),
   domena publiczna, przez [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
-  Oryginalne podpisy usunięte.
+  Oryginalne podpisy usunięte, ryciny powiększone.
 
 Szpilki i podpisy rysuje aplikacja.
