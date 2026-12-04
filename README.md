@@ -32,7 +32,7 @@ Bez konta postępy zapisują się w przeglądarce na danym urządzeniu. Darmowe 
 
 - **te same postępy na telefonie i komputerze** — także po nauce bez internetu, zapiszą się, gdy połączenie wróci,
 - **profil** ze zdjęciem, postępem w obu działach i ostatnimi kolokwiami,
-- **ranking** — opanowane struktury, najlepsze kolokwium i seria dni, osobno dla kości i więzadeł,
+- **ranking** — opanowane struktury (punkt za strukturę nazwaną poprawnie 2 razy z rzędu), najlepsze kolokwium i seria dni, osobno dla kości i więzadeł,
 - **pojedynki na żywo** — 10 pytań w tym samym czasie co przeciwnik (7 z wyborem z czterech i 3 do wpisania po łacinie albo po angielsku);
   przeciwnika wyzwiesz po nicku, prosto z rankingu, losowo albo linkiem wysłanym znajomemu; w trakcie możesz wysłać mu emotkę albo GIF-a.
 
@@ -52,6 +52,8 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - Sprawdzona każda szpilka na wszystkich 101 rycinach: ponad 120 wskazuje teraz dokładnie swoją strukturę — nie jej brzeg, szew obok ani sąsiednią kość.
 - Linie szpilek nie zasłaniają już czubków innych szpilek.
 - Struktury niewidoczne na danym widoku są pytane tylko na rycinach, na których je widać.
+- W zakładkach **Ranking** i **Postępy** jest opis, jak liczą się punkty i postępy: struktura jest opanowana (i daje punkt), gdy nazwiesz ją poprawnie 2 razy z rzędu.
+- W rankingu widać wszystkich, także osoby z zerem punktów; równy wynik daje to samo miejsce.
 
 **1.0.8**
 - Panel „Wygląd”: motyw jasny lub ciemny, kolor każdego działu (z gotowych albo własny), odcień tła i większy tekst.

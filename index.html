@@ -358,6 +358,22 @@ body.in-duel #sect{opacity:.45;pointer-events:none}
 .k-seg button{flex:1;font:600 calc(13px*var(--fz)) var(--ui);padding:7px 14px;border:0;border-radius:7px;background:none;color:var(--muted);cursor:pointer;white-space:nowrap}
 .k-seg button[aria-pressed=true]{background:var(--card);color:var(--fg);box-shadow:0 1px 3px rgba(23,33,43,.18)}
 .k-filt{display:flex;flex-direction:column;gap:8px}
+.k-how{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:var(--plate)}
+.k-how>svg{flex:none;width:20px;height:20px;margin-top:1px;fill:none;stroke:var(--pin);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.k-how>div{min-width:0;display:flex;flex-direction:column;gap:5px}
+.k-how b{font:600 14px var(--ui)}
+.k-how p{margin:0;font-size:14px;line-height:1.45}
+.k-how p.sub{font-size:13px;color:var(--muted)}
+.k-how strong{font-weight:700}
+.k-how .ex{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.k-how .ex span{display:inline-flex;align-items:center;gap:4px}
+.k-how .ex i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font:700 12px var(--ui);font-style:normal;color:#fff}
+.k-how .ex i.ok{background:var(--ok)}.k-how .ex i.bad{background:var(--bad)}
+.k-how .ex em{font-style:normal;margin-left:2px}
+.k-how ul.st{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px;font-size:14px;line-height:1.4}
+.k-how ul.st li{display:grid;grid-template-columns:12px minmax(0,1fr);gap:8px;align-items:baseline}
+.k-how ul.st li>i{width:10px;height:10px;border-radius:50%;align-self:center}
+.k-how ul.st li b{font:600 14px var(--ui)}
 .chips button.plain[aria-pressed=true]{border-color:var(--pin);box-shadow:0 0 0 1px var(--pin)}
 .k-perks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .k-perks li{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--plate);display:flex;flex-direction:column;gap:2px;min-width:0}
@@ -402,6 +418,7 @@ body.in-duel #sect{opacity:.45;pointer-events:none}
 .rank .nk{font-weight:600;overflow-wrap:anywhere}
 .rank .val{font:600 calc(15px*var(--fz)) var(--ui);font-variant-numeric:tabular-nums;white-space:nowrap}.rank .val small{color:var(--muted);font-weight:400}
 .rank li.me{background:var(--pin-bg);box-shadow:inset 0 0 0 1px var(--pin)}
+.rank li.z .val{color:var(--muted);font-weight:500}
 .rank.sk li .nk{height:12px;width:60%;border-radius:6px;background:var(--line)}
 .rank.sk .ava{background:var(--line)}
 .k-me{display:flex;align-items:center;gap:12px;border-radius:12px;padding:10px 12px;background:var(--pin-bg);border:1px solid var(--pin)}
@@ -1587,6 +1604,15 @@ function meter(c){
   return `<div class="meter" role="img" aria-label="opanowane ${c.known}, w nauce ${c.learn}, nowe ${c.new}">${part(c.known,'known','opanowane')}${part(c.learn,'learn','w nauce')}${part(c.new,'new','nowe')}</div>`;
 }
 let gAsk=false,gMsg=null;
+// jak liczą się postępy (zasady jak w record(), level(), IVL i dayStreak())
+function gHow(){
+  const st=(c,n,d)=>`<li><i style="background:var(--m-${c})"></i><span><b>${n}</b> – ${d}</span></li>`;
+  return `<div class="k-how" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg><div><b>Jak liczą się postępy</b>`
+    +'<p>Struktura jest opanowana, gdy nazwiesz ją poprawnie <strong>2 razy z rzędu</strong>: w Szpilkach (wpisane z klawiatury, bez podpowiedzi) albo na Kolokwium. Liczą się kolejne odpowiedzi na tę samą strukturę, także w różnych dniach.</p>'
+    +'<div class="ex" aria-hidden="true"><span><i class="ok">✓</i><i class="ok">✓</i><em>= opanowana</em></span><span><i class="ok">✓</i><i class="bad">✗</i><em>= od nowa</em></span></div>'
+    +'<ul class="st">'+st('new','nowe','jeszcze ich nie ćwiczono')+st('learn','w nauce','już ćwiczone, ale jeszcze nie 2 razy z rzędu dobrze')+st('known','opanowane','2 razy z rzędu dobrze; pomyłka albo „Nie wiem” cofa je do nauki')+'</ul>'
+    +'<p class="sub">Wybór z czterech i wskazywanie na rycinie służą do ćwiczenia, ale struktury nie opanowują. Powtórki: po pierwszej dobrej odpowiedzi struktura wraca następnego dnia, opanowana po 3, 7, 16 i 35 dniach, a pomylona od razu. Dni nauki z rzędu to dni, w których odpowiadasz choć na jedno pytanie.</p></div></div>';
+}
 function gRender(){
   const all=counts(KEYS);
   let rows='';
@@ -1605,7 +1631,7 @@ function gRender(){
     +`<div class="tile"><span>Odpowiedzi dziś</span><b>${td}</b></div></div>`
     +`<div class="sumrow">${ring(KEYS.length?all.known/KEYS.length:0,(KEYS.length?Math.round(all.known/KEYS.length*100):0)+'%','opanowane')}<div class="facts"><span><b>${all.known}</b> z ${KEYS.length} struktur opanowanych</span><span>w nauce: <b>${all.learn}</b> · nowe: <b>${all.new}</b></span></div></div>`+meter(all)
     +'<div class="mlegend"><span><i style="background:var(--m-known)"></i>opanowane</span><span><i style="background:var(--m-learn)"></i>w nauce</span><span><i style="background:var(--m-new)"></i>nowe</span></div>'
-    +'<p class="note">Struktura jest opanowana po dwóch poprawnych odpowiedziach z rzędu, wpisanych z klawiatury i bez podpowiedzi. Liczą się Szpilki i Kolokwium. Opanowane struktury wracają do powtórki po 3, 7, 16 i 35 dniach, a pomylone od razu.</p>'
+    +gHow()
     +`<h2>${TX.heading}</h2><div class="brows">${rows}</div>`;
   if(hard.length)body+='<h2>Najczęściej mylone</h2><ul class="hard">'+hard.map(o=>{const i=KEYINFO[o.k];return `<li><span style="color:inherit;font-size:inherit">${la(i.la)} — ${esc(i.pl)}</span><span>${esc(i.bone)} · błędów: ${o.s.w}, trafień: ${o.s.r}</span></li>`}).join('')+'</ul><div class="row"><button class="go" data-act="gHard">Przećwicz te struktury</button></div>';
   const myEx=prog.exams.filter(x=>(x.sec||'kosci')===SEC);
@@ -1968,29 +1994,51 @@ function nickCheck(){
 // ---------- ranking ----------
 const osoby=n=>n===1?'osoba':(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?'osoby':'osób';
 const METRIC={known:'Opanowane struktury',best_exam:'Najlepsze kolokwium',streak:'Seria dni'};
-const rVal=(r,by)=>by==='known'?`${r.known}<small>/${r.total}</small>`:by==='best_exam'?`${r.best_exam}<small>%</small>`:`${r.streak}<small> ${r.streak===1?'dzień':'dni'}</small>`;
+const rVal=(r,by)=>by==='known'?`${r.known}<small>/${r.total}</small>`:by==='best_exam'?(r.best_exam?`${r.best_exam}<small>%</small>`:'<span title="brak kolokwium z co najmniej 10 stanowiskami">—</span>'):`${r.streak}<small> ${r.streak===1?'dzień':'dni'}</small>`;
+// jak liczą się punkty w wybranej kategorii rankingu (zasady jak w record(), secStats() i dayStreak())
+const HOW={
+  known:['Jak zdobyć punkt',
+    'Struktura daje 1 punkt, gdy nazwiesz ją poprawnie <strong>2 razy z rzędu</strong>. Liczą się kolejne odpowiedzi na tę samą strukturę, także w różnych dniach: w Szpilkach (wpisane z klawiatury, bez podpowiedzi) i na Kolokwium.',
+    'Pomyłka albo „Nie wiem” zeruje licznik i zabiera punkt, dopóki znów nie odpowiesz dobrze 2 razy z rzędu. Wybór z czterech i wskazywanie na rycinie służą do ćwiczenia, ale punktu nie dają.'],
+  best_exam:['Jak liczy się wynik',
+    'Liczy się Twój <strong>najlepszy wynik procentowy</strong> z jednego Kolokwium, które miało co najmniej <strong>10 stanowisk</strong>.',
+    'Słabsze podejście niczego nie odbiera, zostaje najlepszy wynik. Równy wynik daje to samo miejsce, a kto nie ma jeszcze takiego kolokwium, ma kreskę (—).'],
+  streak:['Jak liczy się seria',
+    'Seria to liczba <strong>dni z rzędu</strong>, w których odpowiadasz choć na jedno pytanie w Szpilkach albo na Kolokwium.',
+    'Dzień bez nauki zeruje serię, a dzisiejszy dolicza się po pierwszej odpowiedzi. Równa seria daje to samo miejsce.']
+};
+function kHow(by){
+  const t=HOW[by]||HOW.known;
+  const ex=by==='known'?'<div class="ex" aria-hidden="true"><span><i class="ok">✓</i><i class="ok">✓</i><em>= punkt</em></span><span><i class="ok">✓</i><i class="bad">✗</i><em>= od nowa</em></span></div>':'';
+  return `<div class="k-how" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg><div><b>${t[0]}</b><p>${t[1]}</p>${ex}<p class="sub">${t[2]}</p></div></div>`;
+}
+const rMain=(r,by)=>by==='known'?r.known:by==='best_exam'?r.best_exam:r.streak;
+// miejsca jak w sporcie: ten sam widoczny wynik → to samo miejsce (1, 2, 2, 4); kolejność w remisie zostaje z zapytania
+function rPos(rows,by){const p=[];rows.forEach((r,i)=>{p.push(i&&rMain(rows[i-1],by)===rMain(r,by)?p[i-1]:i+1)});return p}
+const ZHINT={known:'Opanuj pierwszą strukturę, żeby zdobyć punkt.',best_exam:'Zrób kolokwium (min. 10 stanowisk), żeby mieć tu wynik.',streak:'Ucz się dziś, żeby zacząć serię.'};
 function kRank(){
   const R=acct.rank;
   let h=`<div class="k-filt"><div class="k-seg" role="group" aria-label="Dział">${['kosci','wiezadla'].map(s=>`<button data-act="kSec" data-v="${s}" aria-pressed="${R.sec===s}">${SECS[s].name}</button>`).join('')}</div>`
     +`<div class="chips" role="group" aria-label="Kategoria">${Object.keys(METRIC).map(m=>`<button class="plain" data-act="kBy" data-v="${m}" aria-pressed="${R.by===m}">${METRIC[m]}</button>`).join('')}</div></div>`;
+  h+=kHow(R.by);
   if(R.err)return h+`<p class="note">${esc(R.err)}</p>`;
   if(!R.rows)return h+'<ol class="rank sk" aria-hidden="true">'+'<li><span class="pos"></span><span class="ava" style="--s:32px"></span><span class="nk"></span><span class="val"></span></li>'.repeat(4)+'</ol>';
-  const my=acct.on&&acct.me&&acct.me.nick,mi=my?R.rows.findIndex(r=>r.nick===my):-1;
+  const my=acct.on&&acct.me&&acct.me.nick,mi=my?R.rows.findIndex(r=>r.nick===my):-1,pos=rPos(R.rows,R.by),n=R.rows.length;
   if(my){
-    const s=secStats(R.sec),mv=R.by==='known'?s.known:R.by==='best_exam'?s.best_exam:s.streak;
-    h+=`<div class="k-me">${ava(acct.me,40)}<div><b>${mi>=0?`Jesteś na ${mi+1}. miejscu`:mv?'Jesteś poza pierwszą setką':'Jeszcze Cię tu nie ma'}</b><span>${mi>=0?`w tej kategorii: ${R.rows.length}${R.rows.length>=100?'+':''} ${osoby(R.rows.length)}`:mv?'Ucz się dalej, żeby awansować!':R.by==='best_exam'?'Zrób kolokwium (min. 10 stanowisk), żeby pojawić się w rankingu.':R.by==='streak'?'Ucz się codziennie, żeby zbudować serię.':'Opanuj pierwszą strukturę, żeby pojawić się w rankingu.'}</span></div>${mi>=0?`<span class="val">${rVal(R.rows[mi],R.by)}</span>`:''}</div>`;
+    const s=secStats(R.sec),mv=R.by==='known'?s.known:R.by==='best_exam'?s.best_exam:s.streak,tie=mi>=0&&pos.filter(x=>x===pos[mi]).length>1;
+    h+=`<div class="k-me">${ava(acct.me,40)}<div><b>${mi>=0?`Jesteś na ${pos[mi]}. miejscu${tie?' ex aequo':''}`:n>=100?'Jesteś poza pierwszą setką':'Jeszcze Cię tu nie ma'}</b><span>${mi>=0?(mv?`w tej kategorii: ${n}${n>=100?'+':''} ${osoby(n)}`:ZHINT[R.by]):n>=100?'Ucz się dalej, żeby awansować!':'Twój wynik zapisze się na koncie za chwilę.'}</span></div>${mi>=0?`<span class="val">${rVal(R.rows[mi],R.by)}</span>`:''}</div>`;
   }
-  if(!R.rows.length)return h+'<p class="note">Nikt jeszcze nie ma wyników w tej kategorii. Możesz być pierwszy!</p>';
+  if(!n)return h+(my?'':'<p class="note">W rankingu nie ma jeszcze nikogo. Załóż konto i bądź pierwszy!</p>');
   const ch=acct.on&&!DU.na;
-  return h+'<ol class="rank">'+R.rows.map((r,i)=>`<li class="${r.nick===my?'me':''}${i<3?' p'+(i+1):''}${ch&&r.nick!==my?' ch':''}"><span class="pos">${i+1}</span><span class="av">${ava(r,32)}${r.online?'<i class="dot-on" title="teraz w aplikacji"></i>':''}</span><span class="nk">${esc(r.nick)}${r.online?'<small class="on">teraz w aplikacji</small>':''}</span><span class="val">${rVal(r,R.by)}</span>${ch&&r.nick!==my?`<button class="du-ch icon" data-act="duInviteNick" data-v="${esc(r.nick)}" aria-label="Wyzwij ${esc(r.nick)} na pojedynek" title="Wyzwij na pojedynek">${duIco('ki')}</button>`:''}</li>`).join('')+'</ol>';
+  return h+'<ol class="rank">'+R.rows.map((r,i)=>{const z=!rMain(r,R.by),p=pos[i];return `<li class="${r.nick===my?'me':''}${!z&&p<4?' p'+p:''}${z?' z':''}${ch&&r.nick!==my?' ch':''}"><span class="pos">${p}</span><span class="av">${ava(r,32)}${r.online?'<i class="dot-on" title="teraz w aplikacji"></i>':''}</span><span class="nk">${esc(r.nick)}${r.online?'<small class="on">teraz w aplikacji</small>':''}</span><span class="val">${rVal(r,R.by)}</span>${ch&&r.nick!==my?`<button class="du-ch icon" data-act="duInviteNick" data-v="${esc(r.nick)}" aria-label="Wyzwij ${esc(r.nick)} na pojedynek" title="Wyzwij na pojedynek">${duIco('ki')}</button>`:''}</li>`}).join('')+'</ol>';
 }
 async function kRankLoad(force){
   // jedno zapytanie naraz; po błędzie nie ponawiaj sam częściej niż co 30 s (bez pętli przy awarii serwera)
   const R=acct.rank;if(R.loading)return;
   if(!force&&R.t&&Date.now()-R.t<(R.err?30000:60000))return;
   R.loading=true;R.err=null;
-  const ord={known:'known.desc,best_exam.desc',best_exam:'best_exam.desc,known.desc',streak:'streak.desc,known.desc'}[R.by];
-  const flt=R.by==='best_exam'?'&best_exam=gt.0':R.by==='streak'?'&streak=gt.0':'&known=gt.0';
+  const ord={known:'known.desc,best_exam.desc',best_exam:'best_exam.desc,known.desc',streak:'streak.desc,known.desc'}[R.by]+',updated_at.desc';
+  const flt='';// także osoby z zerem w tej kategorii
   const key=R.sec+R.by,q=c=>sbReq(`/rest/v1/ranking?select=${c}&sec=eq.${R.sec}${flt}&order=${ord}&limit=100`,{auth:acct.on});
   try{
     // starsze bazy nie mają kolumn online (1.0.4) albo avatar (1.0.3) — wtedy pytaj o mniej
