@@ -1,6 +1,6 @@
 # Nomina
 
-**Nauka anatomii do kolokwium — kości i więzadła po łacinie, po polsku i po angielsku.**
+**Nauka anatomii do kolokwium — kości, więzadła i mięśnie po łacinie, po polsku i po angielsku.**
 Stworzone przez **Poziomka Studio**.
 
 ### [Otwórz Nominę →](https://kajtulax.github.io/Nomina/)
@@ -12,15 +12,15 @@ Działa w przeglądarce na telefonie i komputerze — bez instalacji i bez rekla
 Na rycinie pojawia się szpilka, a Ty podajesz nazwę wskazanej struktury — po łacinie, po polsku albo po angielsku
 (możesz wybrać jeden język albo parę: łacina i polski, polski i angielski).
 Nomina od razu sprawdza odpowiedź i pokazuje poprawną nazwę, a struktury, które sprawiają Ci trudność,
-wracają częściej. Do nauki jest ponad 430 struktur w dwóch działach:
-**Kości** (osteologia) i **Więzadła** (syndesmologia).
+wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
+**Kości** (osteologia), **Więzadła** (syndesmologia) i **Mięśnie** (miologia).
 
 ## Tryby nauki
 
 - **Szpilki** — rozpoznawanie struktur: wpisujesz nazwę, wybierasz z czterech odpowiedzi albo wskazujesz szpilkę na rycinie.
 - **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów.
 - **Atlas** — ryciny z ponumerowanymi strukturami, wyszukiwarka i podświetlanie (np. wszystkie kolce na miednicy).
-- **Struktury** — ćwiczenie, do której kości lub stawu należy dana struktura.
+- **Struktury** — ćwiczenie, do której kości, stawu lub grupy mięśni należy dana struktura.
 - **Postępy** — co już umiesz, co trzeba powtórzyć, historia kolokwiów i seria dni nauki.
 
 Przycisk **Wygląd** w nagłówku: jasny albo ciemny motyw, kolor każdego działu (także własny), odcień tła,
@@ -31,8 +31,8 @@ większy tekst i kolory przyjazne daltonistom. Ustawienia zapisują się w przeg
 Bez konta postępy zapisują się w przeglądarce na danym urządzeniu. Darmowe konto (nick, e-mail i hasło) daje:
 
 - **te same postępy na telefonie i komputerze** — także po nauce bez internetu, zapiszą się, gdy połączenie wróci,
-- **profil** ze zdjęciem, postępem w obu działach i ostatnimi kolokwiami,
-- **ranking** — opanowane struktury (punkt za strukturę nazwaną poprawnie 2 razy z rzędu), najlepsze kolokwium i seria dni, osobno dla kości i więzadeł,
+- **profil** ze zdjęciem, postępem w każdym dziale i ostatnimi kolokwiami,
+- **ranking** — opanowane struktury (punkt za strukturę nazwaną poprawnie 2 razy z rzędu), najlepsze kolokwium i seria dni, osobno dla każdego działu,
 - **pojedynki na żywo** — 10 pytań w tym samym czasie co przeciwnik (7 z wyborem z czterech i 3 do wpisania po łacinie albo po angielsku);
   przeciwnika wyzwiesz po nicku, prosto z rankingu, losowo albo linkiem wysłanym znajomemu; w trakcie możesz wysłać mu emotkę albo GIF-a.
 
@@ -47,6 +47,24 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - Konto możesz w każdej chwili usunąć (**Konto → Ustawienia → Usuń konto**) — razem z postępami, zdjęciem, pojedynkami i wpisem w rankingu.
 
 ## Co nowego
+
+**1.1.1**
+- **Przerywana linia przy szpilce**: gdy szpilka pyta o kresę, grzebień, brzeg, bruzdę, wcięcie albo łuk,
+  przerywana linia pokazuje cały przebieg tej struktury (w Szpilkach, Kolokwium, pojedynkach i po zaznaczeniu szpilki w Atlasie).
+  Linii nie ma, gdy samemu wskazuje się szpilkę.
+- Kość klinowa: dwie nowe ryciny Graya (od góry oraz od tyłu i od góry) — 27 szpilek, m.in. wyrostki pochyłe,
+  jarzmo klinowe, bruzda przedskrzyżowaniowa, guzek siodła, bruzda tętnicy szyjnej, blaszki i haczyk skrzydłowy, kanał skrzydłowy.
+- Kość czołowa: nowa rycina Graya od przodu z guzem czołowym, wcięciem nadoczodołowym, kresą skroniową, częścią nosową i kolcem nosowym.
+- Kość ramienna: grzebień guzka większego i grzebień guzka mniejszego.
+- Bez zmian w bazie kont — wystarczy podmienić `index.html` i dodać nowe ryciny.
+
+**1.1.0**
+- Nowy dział **Mięśnie**: 27 rycin Graya i 213 szpilek — 160 mięśni głowy, szyi, tułowia i kończyn w 13 grupach,
+  po łacinie, po polsku i po angielsku. Działają Szpilki, Kolokwium, Atlas i Struktury.
+- Odpowiedź bez „m.” też się liczy: „temporalis”, „m. temporalis” i „musculus temporalis” to to samo;
+  po polsku można pominąć „mięsień”, po angielsku „muscle”.
+- Osobny ranking działu Mięśnie, pojedynki na mięśnie i postęp we wszystkich trzech działach w profilu.
+- Kości: na rycinie kości ramiennej od przodu doszedł dół promieniowy.
 
 **1.0.9**
 - Sprawdzona każda szpilka na wszystkich 101 rycinach: ponad 120 wskazuje teraz dokładnie swoją strukturę — nie jej brzeg, szew obok ani sąsiednią kość.
@@ -102,10 +120,10 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Anatomography).
   Ryciny przycięte, część przebarwiona, część wyostrzona na podstawie oryginałów w wyższej rozdzielczości albo powiększona;
   zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
-  Dotyczy plików w `img/` bez przedrostka `lg_` i bez `_g` w nazwie.
-- **Ryciny Graya** — ryciny więzadeł (pliki `img/lg_*`) oraz ryciny kości opisane w aplikacji jako „rycina Graya”
+  Dotyczy plików w `img/` bez przedrostków `lg_`, `mi_`, `emo_` i bez `_g` w nazwie.
+- **Ryciny Graya** — ryciny więzadeł (pliki `img/lg_*`), ryciny mięśni (pliki `img/mi_*`) oraz ryciny kości opisane w aplikacji jako „rycina Graya”
   (pliki z `_g` w nazwie, np. `img/sac_gl.webp`, `img/fem_gb.webp`): H. Gray, *Anatomy of the Human Body* (1918),
   domena publiczna, przez [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
-  Oryginalne podpisy usunięte, ryciny powiększone.
+  Oryginalne podpisy usunięte, ryciny przycięte i powiększone.
 
 Szpilki i podpisy rysuje aplikacja.
