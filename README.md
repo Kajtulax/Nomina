@@ -48,16 +48,6 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 
 ## Co nowego
 
-**1.1.1**
-- **Przerywana linia przy szpilce**: gdy szpilka pyta o kresę, grzebień, brzeg, bruzdę, wcięcie albo łuk,
-  przerywana linia pokazuje cały przebieg tej struktury (w Szpilkach, Kolokwium, pojedynkach i po zaznaczeniu szpilki w Atlasie).
-  Linii nie ma, gdy samemu wskazuje się szpilkę.
-- Kość klinowa: dwie nowe ryciny Graya (od góry oraz od tyłu i od góry) — 27 szpilek, m.in. wyrostki pochyłe,
-  jarzmo klinowe, bruzda przedskrzyżowaniowa, guzek siodła, bruzda tętnicy szyjnej, blaszki i haczyk skrzydłowy, kanał skrzydłowy.
-- Kość czołowa: nowa rycina Graya od przodu z guzem czołowym, wcięciem nadoczodołowym, kresą skroniową, częścią nosową i kolcem nosowym.
-- Kość ramienna: grzebień guzka większego i grzebień guzka mniejszego.
-- Bez zmian w bazie kont — wystarczy podmienić `index.html` i dodać nowe ryciny.
-
 **1.1.0**
 - Nowy dział **Mięśnie**: 27 rycin Graya i 213 szpilek — 160 mięśni głowy, szyi, tułowia i kończyn w 13 grupach,
   po łacinie, po polsku i po angielsku. Działają Szpilki, Kolokwium, Atlas i Struktury.
