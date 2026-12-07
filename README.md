@@ -48,6 +48,21 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 
 ## Co nowego
 
+**1.3.2**
+- **Troczek zginaczy** (więzadło poprzeczne nadgarstka) w stawach ręki — szpilka na rycinie dłoni (Gray 427), nad kanałem
+  nadgarstka.
+- Bez zmian w bazie kont — wystarczy podmienić `index.html` (paczka aktualizacyjna zawiera też ryciny ręki z 1.3.1).
+
+**1.3.1**
+- **Więzadła ręki**: nowa grupa „stawy ręki” w dziale Więzadła — pięć rycin Graya (nadgarstek od strony dłoniowej
+  i grzbietowej, przekrój czołowy stawów nadgarstka oraz palec od strony dłoniowej i z boku) z 24 szpilkami: więzadła
+  promieniowo-nadgarstkowe, poboczne nadgarstka, międzynadgarstkowe, grochowato-haczykowe i grochowato-śródręczne,
+  nadgarstkowo-śródręczne, śródręczne, więzadło poprzeczne głębokie śródręcza oraz więzadła poboczne i dłoniowe palców.
+- W połączeniach kości przedramienia doszły więzadła promieniowo-łokciowe dłoniowe i grzbietowe oraz krążek stawowy
+  stawu promieniowo-łokciowego dalszego.
+- Bez zmian w bazie kont — wystarczy podmienić `index.html` i dodać 5 nowych rycin (`img/lg_wr_a.webp`,
+  `img/lg_wr_p.webp`, `img/lg_wr_s.webp`, `img/lg_dg_a.webp`, `img/lg_dg_u.webp`).
+
 **1.3.0**
 - **Kalendarz nauki** w Postępach: dni nauki z ostatnich miesięcy, najdłuższa seria i rekord dnia. Na komputerze pasek
   boczny pokazuje dzisiejsze odpowiedzi, serię i ostatnie 7 dni.
