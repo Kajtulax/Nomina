@@ -54,6 +54,7 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - **E-mail nigdy nie jest pokazywany** — służy wyłącznie do logowania i resetu hasła.
 - Szczegółowe postępy widzisz tylko Ty.
 - Konto możesz w każdej chwili usunąć (**Konto → Ustawienia → Usuń konto**) — razem z postępami, zdjęciem, pojedynkami i wpisem w rankingu.
+- Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://kajtulax.github.io/Nomina/#prywatnosc) (link także w stopce).
 
 ## Co nowego
 
