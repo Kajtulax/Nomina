@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/logo-dark.webp">
+    <img src="img/logo.webp" alt="Nomina — logo: czaszka, w połowie z mięśniami twarzy" width="300">
+  </picture>
+</p>
+
 # Nomina
 
 **Nauka anatomii do kolokwium — kości, więzadła i mięśnie po łacinie, po polsku i po angielsku.**
@@ -158,10 +165,12 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Anatomography).
   Ryciny przycięte, część przebarwiona, część wyostrzona na podstawie oryginałów w wyższej rozdzielczości albo powiększona;
   zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
-  Dotyczy plików w `img/` bez przedrostków `lg_`, `mi_`, `emo_` i bez `_g` w nazwie.
+  Dotyczy plików w `img/` bez przedrostków `lg_`, `mi_`, `emo_` i bez `_g` w nazwie (poza plikami logo, niżej).
 - **Ryciny Graya** — ryciny więzadeł (pliki `img/lg_*`), ryciny mięśni (pliki `img/mi_*`) oraz ryciny kości opisane w aplikacji jako „rycina Graya”
   (pliki z `_g` w nazwie, np. `img/sac_gl.webp`, `img/fem_gb.webp`): H. Gray, *Anatomy of the Human Body* (1918),
   domena publiczna, przez [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
   Oryginalne podpisy usunięte, ryciny przycięte i powiększone.
+- **Logo Nominy** (pliki `img/logo.webp`, `img/logo-dark.webp`, `img/og.jpg`, `img/icon-192.png`, `img/icon-512.png`,
+  `img/apple-touch-icon.png`) — znak Poziomka Studio; nie jest objęte licencjami rycin.
 
 Szpilki i podpisy rysuje aplikacja.
