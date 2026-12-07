@@ -13,6 +13,8 @@ Stworzone przez **Poziomka Studio**.
 ### [Otwórz Nominę →](https://kajtulax.github.io/Nomina/)
 
 Działa w przeglądarce na telefonie i komputerze — bez instalacji i bez reklam.
+Na telefonie możesz dodać Nominę do ekranu głównego (w menu przeglądarki: „Dodaj do ekranu głównego”) —
+pojawi się tam z ikoną logo.
 
 ## Jak to działa
 
@@ -58,7 +60,6 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 **1.3.2**
 - **Troczek zginaczy** (więzadło poprzeczne nadgarstka) w stawach ręki — szpilka na rycinie dłoni (Gray 427), nad kanałem
   nadgarstka.
-- Bez zmian w bazie kont — wystarczy podmienić `index.html` (paczka aktualizacyjna zawiera też ryciny ręki z 1.3.1).
 
 **1.3.1**
 - **Więzadła ręki**: nowa grupa „stawy ręki” w dziale Więzadła — pięć rycin Graya (nadgarstek od strony dłoniowej
@@ -67,8 +68,6 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
   nadgarstkowo-śródręczne, śródręczne, więzadło poprzeczne głębokie śródręcza oraz więzadła poboczne i dłoniowe palców.
 - W połączeniach kości przedramienia doszły więzadła promieniowo-łokciowe dłoniowe i grzbietowe oraz krążek stawowy
   stawu promieniowo-łokciowego dalszego.
-- Bez zmian w bazie kont — wystarczy podmienić `index.html` i dodać 5 nowych rycin (`img/lg_wr_a.webp`,
-  `img/lg_wr_p.webp`, `img/lg_wr_s.webp`, `img/lg_dg_a.webp`, `img/lg_dg_u.webp`).
 
 **1.3.0**
 - **Kalendarz nauki** w Postępach: dni nauki z ostatnich miesięcy, najdłuższa seria i rekord dnia. Na komputerze pasek
@@ -77,21 +76,19 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
   przed startem pokazuje ostatnie wyniki i najlepszy z nich. W trakcie kolokwium nie da się przypadkiem zmienić działu.
 - Telefon: zakładki na dole chowają się tylko przy otwartej klawiaturze, pasek powtórek mieści się w jednym rzędzie,
   miniatury rycin w Atlasie są w jednym przewijanym rzędzie. Link „Przejdź do treści” dla nawigacji klawiaturą.
-- Bez zmian w bazie kont — wystarczy podmienić `index.html`.
 
 **1.2.0**
 - **Nowy wygląd**: na komputerze działy i tryby są w pasku bocznym, więc rycina ma więcej miejsca; na tablecie zakładki
   są pod paskiem u góry; na telefonie zakładki są na dole ekranu, pod kciukiem, i chowają się, kiedy wpisujesz odpowiedź.
 - Znak marki — szpilka z obwódką, w kolorze działu. Nowe kroje pisma: Newsreader (łacina i tytuły) i Geist (interfejs).
 - Jaśniejsze tła jasnego motywu; pola, listy wyboru, przyciski i karty wyglądają tak samo we wszystkich trybach i motywach.
-- Bez zmian w bazie kont — wystarczy podmienić `index.html`.
 
 **1.1.2**
 - **Dokładne przerywane linie**: brzegi i wcięcia (m.in. łopatki, kości miednicznej, ciemieniowej, mostka, kręgów,
   kości przedramienia i żuchwy) biegną tuż przy krawędzi kości i nie wychodzą poza nią; czubek szpilki leży na linii.
 - Kresy, bruzdy, grzebienie i łuki poprawione na powiększeniach rycin — m.in. kresa skośna żuchwy, kresy skroniowe,
   kresa łukowata, łuk brwiowy, bruzdy kości skokowej i piętowej; grzebień koguta i wcięcie promieniowe kości łokciowej mają obrys.
-- Razem 59 poprawionych linii na 31 rycinach. Bez zmian w bazie kont — wystarczy podmienić `index.html`.
+- Razem 59 poprawionych linii na 31 rycinach.
 
 **1.1.1**
 - **Przerywana linia przy szpilce**: gdy szpilka pyta o kresę, grzebień, brzeg, bruzdę, wcięcie albo łuk,
@@ -101,7 +98,6 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
   jarzmo klinowe, bruzda przedskrzyżowaniowa, guzek siodła, bruzda tętnicy szyjnej, blaszki i haczyk skrzydłowy, kanał skrzydłowy.
 - Kość czołowa: nowa rycina Graya od przodu z guzem czołowym, wcięciem nadoczodołowym, kresą skroniową, częścią nosową i kolcem nosowym.
 - Kość ramienna: grzebień guzka większego i grzebień guzka mniejszego.
-- Bez zmian w bazie kont — wystarczy podmienić `index.html` i dodać nowe ryciny.
 
 **1.1.0**
 - Nowy dział **Mięśnie**: 27 rycin Graya i 213 szpilek — 160 mięśni głowy, szyi, tułowia i kończyn w 13 grupach,
@@ -157,20 +153,19 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 
 ## Ryciny i licencje
 
-- **Animowane emotki** w pojedynkach (pliki `img/emo_*.webp`): Noto Emoji Animation, © Google,
-  licencja [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); zmniejszone.
-- **GIF-y** w pojedynkach wyszukuje i dostarcza [GIPHY](https://giphy.com).
-- **Ryciny kości** — BodyParts3D / Anatomography, © The Database Center for Life Science, licencja
+- **Ryciny kości** (poza rycinami podpisanymi w aplikacji jako „rycina Graya”) — BodyParts3D / Anatomography,
+  © The Database Center for Life Science, licencja
   [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en), przez
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Anatomography).
   Ryciny przycięte, część przebarwiona, część wyostrzona na podstawie oryginałów w wyższej rozdzielczości albo powiększona;
   zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
-  Dotyczy plików w `img/` bez przedrostków `lg_`, `mi_`, `emo_` i bez `_g` w nazwie (poza plikami logo, niżej).
-- **Ryciny Graya** — ryciny więzadeł (pliki `img/lg_*`), ryciny mięśni (pliki `img/mi_*`) oraz ryciny kości opisane w aplikacji jako „rycina Graya”
-  (pliki z `_g` w nazwie, np. `img/sac_gl.webp`, `img/fem_gb.webp`): H. Gray, *Anatomy of the Human Body* (1918),
-  domena publiczna, przez [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
+- **Ryciny Graya** — wszystkie ryciny więzadeł i mięśni oraz ryciny kości podpisane „rycina Graya”:
+  H. Gray, *Anatomy of the Human Body* (1918), domena publiczna, przez
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
   Oryginalne podpisy usunięte, ryciny przycięte i powiększone.
-- **Logo Nominy** (pliki `img/logo.webp`, `img/logo-dark.webp`, `img/og.jpg`, `img/icon-192.png`, `img/icon-512.png`,
-  `img/apple-touch-icon.png`) — znak Poziomka Studio; nie jest objęte licencjami rycin.
+- **Animowane emotki** w pojedynkach: Noto Emoji Animation, © Google,
+  licencja [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); zmniejszone.
+- **GIF-y** w pojedynkach wyszukuje i dostarcza [GIPHY](https://giphy.com).
+- **Logo Nominy** — znak Poziomka Studio; nie jest objęte licencjami rycin.
 
 Szpilki i podpisy rysuje aplikacja.
