@@ -21,9 +21,9 @@ wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
 - **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów.
 - **Atlas** — ryciny z ponumerowanymi strukturami, wyszukiwarka i podświetlanie (np. wszystkie kolce na miednicy).
 - **Struktury** — ćwiczenie, do której kości, stawu lub grupy mięśni należy dana struktura.
-- **Postępy** — co już umiesz, co trzeba powtórzyć, historia kolokwiów i seria dni nauki.
+- **Postępy** — co już umiesz, co trzeba powtórzyć, kalendarz nauki z ostatnich miesięcy, historia kolokwiów i seria dni nauki.
 
-Przycisk **Wygląd** w nagłówku: jasny albo ciemny motyw, kolor każdego działu (także własny), odcień tła,
+Przycisk **Wygląd** (na komputerze na dole paska bocznego, na telefonie ikona palety u góry): jasny albo ciemny motyw, kolor każdego działu (także własny), odcień tła,
 większy tekst i kolory przyjazne daltonistom. Ustawienia zapisują się w przeglądarce.
 
 ## Konto (nieobowiązkowe)
@@ -47,6 +47,29 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - Konto możesz w każdej chwili usunąć (**Konto → Ustawienia → Usuń konto**) — razem z postępami, zdjęciem, pojedynkami i wpisem w rankingu.
 
 ## Co nowego
+
+**1.3.0**
+- **Kalendarz nauki** w Postępach: dni nauki z ostatnich miesięcy, najdłuższa seria i rekord dnia. Na komputerze pasek
+  boczny pokazuje dzisiejsze odpowiedzi, serię i ostatnie 7 dni.
+- Spokojniejsza zła odpowiedź (bez zalewania karty czerwienią), pomyłki po rundzie w czytelnych wierszach, a Kolokwium
+  przed startem pokazuje ostatnie wyniki i najlepszy z nich. W trakcie kolokwium nie da się przypadkiem zmienić działu.
+- Telefon: zakładki na dole chowają się tylko przy otwartej klawiaturze, pasek powtórek mieści się w jednym rzędzie,
+  miniatury rycin w Atlasie są w jednym przewijanym rzędzie. Link „Przejdź do treści” dla nawigacji klawiaturą.
+- Bez zmian w bazie kont — wystarczy podmienić `index.html`.
+
+**1.2.0**
+- **Nowy wygląd**: na komputerze działy i tryby są w pasku bocznym, więc rycina ma więcej miejsca; na tablecie zakładki
+  są pod paskiem u góry; na telefonie zakładki są na dole ekranu, pod kciukiem, i chowają się, kiedy wpisujesz odpowiedź.
+- Znak marki — szpilka z obwódką, w kolorze działu. Nowe kroje pisma: Newsreader (łacina i tytuły) i Geist (interfejs).
+- Jaśniejsze tła jasnego motywu; pola, listy wyboru, przyciski i karty wyglądają tak samo we wszystkich trybach i motywach.
+- Bez zmian w bazie kont — wystarczy podmienić `index.html`.
+
+**1.1.2**
+- **Dokładne przerywane linie**: brzegi i wcięcia (m.in. łopatki, kości miednicznej, ciemieniowej, mostka, kręgów,
+  kości przedramienia i żuchwy) biegną tuż przy krawędzi kości i nie wychodzą poza nią; czubek szpilki leży na linii.
+- Kresy, bruzdy, grzebienie i łuki poprawione na powiększeniach rycin — m.in. kresa skośna żuchwy, kresy skroniowe,
+  kresa łukowata, łuk brwiowy, bruzdy kości skokowej i piętowej; grzebień koguta i wcięcie promieniowe kości łokciowej mają obrys.
+- Razem 59 poprawionych linii na 31 rycinach. Bez zmian w bazie kont — wystarczy podmienić `index.html`.
 
 **1.1.1**
 - **Przerywana linia przy szpilce**: gdy szpilka pyta o kresę, grzebień, brzeg, bruzdę, wcięcie albo łuk,
