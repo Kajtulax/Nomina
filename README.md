@@ -65,7 +65,7 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - **Zdjęcia więzadeł i mięśni**: przełącznik „Ryciny | Zdjęcia” działa także w Więzadłach i Mięśniach. 50 zdjęć
   prawdziwych preparatów mięśni (głowa, szyja, grzbiet, brzuch, kończyny) z 235 szpilkami i 5 zdjęć stawów
   z 10 szpilkami na więzadłach. Każdy dział pamięta własny wybór.
-- Ładniejsze zdjęcia: przyciemnione, rozmyte tło z tego samego zdjęcia zamiast płaskiej czerni, a pod opisem autor zdjęcia.
+- Pod każdym zdjęciem widać jego autora.
 
 **1.4.0**
 - **Zdjęcia prawdziwych kości**: w dziale Kości przełącznik „Ryciny | Zdjęcia” w Szpilkach, Kolokwium i Atlasie —

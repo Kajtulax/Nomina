@@ -1113,9 +1113,8 @@ body.in-exam #sect{opacity:.45;pointer-events:none}
 .srcsw button:disabled{opacity:.55;cursor:default}
 .plate.foto .pbg{fill:#171513}
 html[data-src="foto"] .thumbs button{background:#171513}
-/* 1.5.0: zdjęcie na własnym, rozmytym tle zamiast płaskiej czerni; podpis autora pod opisem */
-.plate .fbg{pointer-events:none}
-.plate.foto image.fimg{filter:none}
+/* 1.5.0: zdjęcia preparatów mają czarne tło, więc ramka też jest czarna; podpis autora zdjęcia pod opisem */
+.plate.foto.fcut .pbg{fill:#000}
 .cap[data-cr]::after{content:attr(data-cr);display:block;margin-top:3px;font:400 calc(11.5px*var(--fz))/1.3 var(--ui);color:var(--muted);letter-spacing:0;font-style:normal}
 @media (max-width:760px){.cap[data-cr]::after{font-size:calc(11px*var(--fz));margin-top:1px}}
 @media (max-width:760px){
@@ -1686,11 +1685,7 @@ function drawPlate(svg,plate,marks,opt){
   svg.setAttribute('viewBox',`${-m} 0 ${W+2*m} ${H}`);
   const lay=layout(plate,marks.map(k=>k.q)),mk=new Map(marks.map(k=>[k.q,k]));
   const fresh=svg.dataset.pid!==plate.id;svg.dataset.pid=plate.id;
-  const fid=(svg.id||'pl')+'-fb';
-  let h=`<rect class="pbg" x="${-m}" y="0" width="${W+2*m}" height="${H}" rx="${R*.7}"/>`
-    +(plate.foto?`<defs><clipPath id="${fid}c"><rect x="${-m}" y="0" width="${W+2*m}" height="${H}" rx="${R*.7}"/></clipPath><filter id="${fid}f" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="${Math.round(W/28)}"/><feColorMatrix type="matrix" values=".5 0 0 0 0 0 .5 0 0 0 0 0 .5 0 0 0 0 0 1 0"/></filter></defs>`
-      +`<image class="fbg" href="${esc(plate.img)}" x="${-m}" y="0" width="${W+2*m}" height="${H}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${fid}c)" filter="url(#${fid}f)" aria-hidden="true"/>`:'')
-    +`<image class="${fresh?'fresh':''}${plate.foto?' fimg':''}" href="${esc(plate.img)}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="none"/>`;
+  let h=`<rect class="pbg" x="${-m}" y="0" width="${W+2*m}" height="${H}" rx="${R*.7}"/><image class="${fresh?'fresh':''}" href="${esc(plate.img)}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="none"/>`;
   lay.forEach((o,i)=>{
     const k=mk.get(o.q);k.n=i;
     const sh=dashPath(o.q,W,H),shc=sh&&sh.c?' ob':'';
@@ -1707,6 +1702,7 @@ const capOf=p=>`${la(p.bone)} (${esc(plOf(p.bone))}) · ${esc(p.view)}`;
 // zdjęcie: kto je zrobił (pod podpisem) i co pokazuje (dla czytników ekranu)
 function fotoMeta(svg,plate){
   const al=svg.dataset.al||(svg.dataset.al=svg.getAttribute('aria-label')||'');
+  svg.classList.toggle('fcut',!!plate.foto&&SEC!=='kosci');   // preparaty: czyste czarne tło zdjęcia, ramka w tym samym kolorze
   svg.setAttribute('aria-label',plate.foto?al.replace(/^Rycina/,SEC==='kosci'?'Zdjęcie kości':'Zdjęcie preparatu'):al);
   const cap=svg.parentElement&&svg.parentElement.querySelector('.cap');
   if(cap){if(plate.foto&&plate.cr)cap.dataset.cr='Zdjęcie: '+plate.cr;else delete cap.dataset.cr}
@@ -3310,8 +3306,7 @@ const NI={
 };
 // najnowsza wersja na początku; sb:1 = tylko gdy są konta (wersja na GitHub Pages)
 const NEWS=[{v:'1.5.0',items:[
-  {ic:'image',t:'Zdjęcia więzadeł i mięśni',d:'Przełącznik „Ryciny | Zdjęcia” działa teraz także w Więzadłach i Mięśniach — w Szpilkach, Kolokwium i Atlasie. 50 zdjęć prawdziwych preparatów mięśni (głowa, szyja, grzbiet, brzuch, kończyny) z 235 szpilkami i 5 zdjęć stawów ze szpilkami na więzadłach. Postępy są wspólne z rycinami, a każdy dział pamięta własny wybór.'},
-  {ic:'image',t:'Ładniejsze zdjęcia',d:'Zdjęcie leży na własnym, przyciemnionym i rozmytym tle zamiast na płaskiej czerni, a pod opisem widać, kto je zrobił.'}
+  {ic:'image',t:'Zdjęcia więzadeł i mięśni',d:'Przełącznik „Ryciny | Zdjęcia” działa teraz także w Więzadłach i Mięśniach — w Szpilkach, Kolokwium i Atlasie. 50 zdjęć prawdziwych preparatów mięśni (głowa, szyja, grzbiet, brzuch, kończyny) z 235 szpilkami i 5 zdjęć stawów ze szpilkami na więzadłach. Postępy są wspólne z rycinami, a każdy dział pamięta własny wybór. Pod każdym zdjęciem widać, kto je zrobił.'}
 ]},{v:'1.4.0',items:[
   {ic:'image',t:'Zdjęcia prawdziwych kości',d:'W dziale Kości nowy przełącznik „Ryciny | Zdjęcia” w Szpilkach, Kolokwium i Atlasie. 37 zdjęć prawdziwych kości — czaszka, żuchwa, kręgi, kość krzyżowa, pierwsze żebro, obojczyk, łopatka, kości ramienia i przedramienia, miednica, kość udowa, rzepka, piszczel i stopa — z 249 szpilkami. Postępy są wspólne: ta sama struktura na rycinie i na zdjęciu to jedna pozycja.'}
 ]},{v:'1.3.2',items:[
