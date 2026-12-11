@@ -26,6 +26,8 @@ wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
 
 ## Tryby nauki
 
+- **Start** — strona na wejście: dzisiejsze odpowiedzi i seria dni nauki, przycisk „Kontynuuj” do ostatniego trybu,
+  **pytanie dnia** w każdym dziale (to samo dla wszystkich), powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości.
 - **Szpilki** — rozpoznawanie struktur: wpisujesz nazwę, wybierasz z czterech odpowiedzi albo wskazujesz szpilkę na rycinie.
 - **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów.
 - **Atlas** — ryciny z ponumerowanymi strukturami, wyszukiwarka i podświetlanie (np. wszystkie kolce na miednicy).
@@ -48,7 +50,7 @@ Bez konta postępy zapisują się w przeglądarce na danym urządzeniu. Darmowe 
 - **pojedynki na żywo** — 10 pytań w tym samym czasie co przeciwnik (7 z wyborem z czterech i 3 do wpisania po łacinie albo po angielsku);
   przeciwnika wyzwiesz po nicku, prosto z rankingu, losowo albo linkiem wysłanym znajomemu; w trakcie możesz wysłać mu emotkę albo GIF-a.
 
-Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce same przeniosą się na konto.
+Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, obok „Wyglądu”). Postępy zapisane już w przeglądarce same przeniosą się na konto.
 
 ### Prywatność
 
@@ -60,6 +62,13 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
 ## Co nowego
+
+**1.6.0**
+- **Strona Start**: nowa pierwsza zakładka — powitanie z dzisiejszymi odpowiedziami i serią dni nauki, przycisk
+  „Kontynuuj” do ostatniego trybu, a pod spodem powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości.
+- **Pytanie dnia**: codziennie jedno pytanie w każdym dziale, to samo dla wszystkich. Odpowiedź liczy się do postępów,
+  a trafienia dzień po dniu budują osobną serię pytań dnia.
+- Na telefonie konto jest teraz pod ikonką u góry, obok „Wyglądu”, więc dolny pasek mieści Start i wszystkie tryby.
 
 **1.5.0**
 - **Zdjęcia więzadeł i mięśni**: przełącznik „Ryciny | Zdjęcia” działa także w Więzadłach i Mięśniach. 50 zdjęć
