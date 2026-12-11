@@ -10,7 +10,7 @@
 **Nauka anatomii do kolokwium — kości, więzadła i mięśnie po łacinie, po polsku i po angielsku.**
 Stworzone przez **Poziomka Studio**.
 
-### [Otwórz Nominę →](https://kajtulax.github.io/Nomina/)
+### [Otwórz Nominę →](https://nominaanatomia.pl/)
 
 Działa w przeglądarce na telefonie i komputerze — bez instalacji i bez reklam.
 Na telefonie możesz dodać Nominę do ekranu głównego (w menu przeglądarki: „Dodaj do ekranu głównego”) —
@@ -18,7 +18,7 @@ pojawi się tam z ikoną logo.
 
 ## Jak to działa
 
-Na rycinie pojawia się szpilka, a Ty podajesz nazwę wskazanej struktury — po łacinie, po polsku albo po angielsku
+Na rycinie albo na zdjęciu prawdziwego preparatu pojawia się szpilka, a Ty podajesz nazwę wskazanej struktury — po łacinie, po polsku albo po angielsku
 (możesz wybrać jeden język albo parę: łacina i polski, polski i angielski).
 Nomina od razu sprawdza odpowiedź i pokazuje poprawną nazwę, a struktury, które sprawiają Ci trudność,
 wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
@@ -31,6 +31,9 @@ wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
 - **Atlas** — ryciny z ponumerowanymi strukturami, wyszukiwarka i podświetlanie (np. wszystkie kolce na miednicy).
 - **Struktury** — ćwiczenie, do której kości, stawu lub grupy mięśni należy dana struktura.
 - **Postępy** — co już umiesz, co trzeba powtórzyć, kalendarz nauki z ostatnich miesięcy, historia kolokwiów i seria dni nauki.
+
+W każdym dziale jest przełącznik **Ryciny | Zdjęcia** (w Szpilkach, Kolokwium i Atlasie): pytania z rycin albo ze zdjęć
+prawdziwych kości i preparatów. Postępy są wspólne — ta sama struktura na rycinie i na zdjęciu to jedna pozycja.
 
 Przycisk **Wygląd** (na komputerze na dole paska bocznego, na telefonie ikona palety u góry): jasny albo ciemny motyw, kolor każdego działu (także własny), odcień tła,
 większy tekst i kolory przyjazne daltonistom. Ustawienia zapisują się w przeglądarce.
@@ -54,9 +57,21 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
 - **E-mail nigdy nie jest pokazywany** — służy wyłącznie do logowania i resetu hasła.
 - Szczegółowe postępy widzisz tylko Ty.
 - Konto możesz w każdej chwili usunąć (**Konto → Ustawienia → Usuń konto**) — razem z postępami, zdjęciem, pojedynkami i wpisem w rankingu.
-- Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://kajtulax.github.io/Nomina/#prywatnosc) (link także w stopce).
+- Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
 ## Co nowego
+
+**1.5.0**
+- **Zdjęcia więzadeł i mięśni**: przełącznik „Ryciny | Zdjęcia” działa także w Więzadłach i Mięśniach. 50 zdjęć
+  prawdziwych preparatów mięśni (głowa, szyja, grzbiet, brzuch, kończyny) z 235 szpilkami i 5 zdjęć stawów
+  z 10 szpilkami na więzadłach. Każdy dział pamięta własny wybór.
+- Ładniejsze zdjęcia: przyciemnione, rozmyte tło z tego samego zdjęcia zamiast płaskiej czerni, a pod opisem autor zdjęcia.
+
+**1.4.0**
+- **Zdjęcia prawdziwych kości**: w dziale Kości przełącznik „Ryciny | Zdjęcia” w Szpilkach, Kolokwium i Atlasie —
+  37 zdjęć (czaszka, żuchwa, kręgi, kość krzyżowa, pierwsze żebro, obojczyk, łopatka, kości ramienia i przedramienia,
+  miednica, kość udowa, rzepka, piszczel i stopa) z 249 szpilkami.
+- Nowy adres: **nominaanatomia.pl**. Postępy zapisane pod starym adresem przenoszą się same przy pierwszej wizycie.
 
 **1.3.2**
 - **Troczek zginaczy** (więzadło poprzeczne nadgarstka) w stawach ręki — szpilka na rycinie dłoni (Gray 427), nad kanałem
@@ -164,9 +179,17 @@ Konto założysz w zakładce **Konto**. Postępy zapisane już w przeglądarce s
   H. Gray, *Anatomy of the Human Body* (1918), domena publiczna, przez
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
   Oryginalne podpisy usunięte, ryciny przycięte i powiększone.
+- **Zdjęcia kości** — MAKY.OREL, zbiory antropologiczne Wydziału Pedagogicznego Uniwersytetu Karola w Pradze, przez
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:ListFiles/MAKY.OREL); licencja CC0, a trzy zdjęcia czaszki
+  (od przodu, od dołu i podstawa od wewnątrz) [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+  Zdjęcia przycięte, obrócone i zmniejszone.
+- **Zdjęcia preparatów więzadeł i mięśni** — Anatomist90, przez
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Pictures_by_Anatomist90), licencja
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Podpisy, strzałki i numery usunięte, zdjęcia przycięte
+  i zmniejszone; zmienione zdjęcia udostępniane są na tej samej licencji (CC BY-SA 3.0).
 - **Animowane emotki** w pojedynkach: Noto Emoji Animation, © Google,
   licencja [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); zmniejszone.
 - **GIF-y** w pojedynkach wyszukuje i dostarcza [GIPHY](https://giphy.com).
 - **Logo Nominy** — znak Poziomka Studio; nie jest objęte licencjami rycin.
 
-Szpilki i podpisy rysuje aplikacja.
+Szpilki i podpisy na rycinach i zdjęciach rysuje aplikacja.
