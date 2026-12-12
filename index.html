@@ -1590,7 +1590,6 @@ apply();
       <div class="stage" id="s-stage"><svg class="plate" id="s-plate" role="img" aria-label="Rycina ze wskazaną strukturą"></svg><p class="cap" id="s-cap"></p></div>
       <section class="panel" id="s-panel" aria-live="polite"></section>
     </div>
-    <div class="tiles" id="s-cards"></div>
     <section class="s-glob" id="s-glob" aria-labelledby="s-gh" hidden>
       <h2 class="s-h" id="s-gh">Cała Nomina <span>wszystkie konta razem</span></h2>
       <div class="tiles" id="s-gt"></div>
@@ -4385,7 +4384,7 @@ function sQ(fresh){
     body:`<form data-form="sCheck" novalidate>${langFields('s',set.lang)}<p class="hint" id="s-hint" hidden></p><div class="row"><button class="go">Sprawdź</button><button type="button" class="ghost" data-act="sHint">Podpowiedź</button><button type="button" class="ghost" data-act="sSkip">Nie wiem</button></div></form>`});
 }
 function sTiles(){
-  const el=$('#s-cards');if(!el)return;
+  const el=$('#s-cards');if(el){
   const due=dueN(),all=counts(KEYS),n=KEYS.length,pc=n?Math.round(all.known/n*100):0;
   const ex=prog.exams.filter(x=>(x.sec||'kosci')===SEC&&x.m),lx=ex[ex.length-1];
   let h=`<div class="tile${due?' due':''}"><span>Na dziś do powtórki</span><b>${due}</b>${due?'<button class="go sm" data-act="pDue">Powtórz teraz</button>':'<em>nic nie czeka</em>'}</div>`
@@ -4403,7 +4402,7 @@ function sTiles(){
     }else h+='<div class="tile"><span>Konto</span><em>Postępy na każdym urządzeniu, ranking i pojedynki na żywo.</em><button class="link" data-act="tab" data-t="konto">zaloguj się</button></div>';
   }
   el.classList.toggle('odd',c%2===1);
-  if(el.dataset.h!==h){el.dataset.h=h;el.innerHTML=h}
+  if(el.dataset.h!==h){el.dataset.h=h;el.innerHTML=h}}
   const L=newsList(null)[0],nw=$('#s-news');
   if(nw)nw.innerHTML=L?`<span><b>Nowe w wersji ${esc(L.v)}:</b> ${L.items.map(x=>x.t).join(', ')}.</span><button class="ghost" data-act="newsShow">Co nowego</button>`:'';
 }
