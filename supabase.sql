@@ -28,10 +28,10 @@ create table if not exists public.progress (
   updated_at timestamptz not null default now()
 );
 
--- Statystyki do rankingu (jedna linia na dział: kości / więzadła)
+-- Statystyki do rankingu (jedna linia na dział: kości / więzadła / mięśnie / nerwy i naczynia)
 create table if not exists public.stats (
   user_id uuid not null references auth.users (id) on delete cascade,
-  sec text not null check (sec in ('kosci', 'wiezadla')),
+  sec text not null check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy')),
   known int not null default 0 check (known between 0 and 5000),
   total int not null default 0 check (total between 0 and 5000),
   best_exam int not null default 0 check (best_exam between 0 and 100),
@@ -135,7 +135,7 @@ create policy "avatars: własne usuwa" on storage.objects for delete to authenti
 create table if not exists public.duels (
   id uuid primary key default gen_random_uuid(),
   kind text not null check (kind in ('invite', 'random', 'link')),
-  sec text not null check (sec in ('kosci', 'wiezadla')),
+  sec text not null check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy')),
   a uuid not null references auth.users (id) on delete cascade,   -- wyzywający
   b uuid references auth.users (id) on delete cascade,            -- przeciwnik
   status text not null default 'waiting' check (status in ('waiting', 'live', 'done', 'declined', 'cancelled', 'expired')),
@@ -266,7 +266,7 @@ language plpgsql security definer set search_path = '' as $$
 declare me uuid := auth.uid(); opp uuid; seen timestamptz; d public.duels;
 begin
   if me is null then raise exception 'not_authenticated'; end if;
-  if p_kind not in ('invite', 'random', 'link') or p_sec not in ('kosci', 'wiezadla') then raise exception 'bad_request'; end if;
+  if p_kind not in ('invite', 'random', 'link') or p_sec not in ('kosci', 'wiezadla', 'miesnie', 'nerwy') then raise exception 'bad_request'; end if;
   if jsonb_typeof(p_q) is distinct from 'array' or jsonb_array_length(p_q) <> 10
      or exists (select 1 from jsonb_array_elements(p_q) x where jsonb_typeof(x) <> 'object' or coalesce(x ->> 't', '') not in ('c', 'w'))
   then raise exception 'bad_questions'; end if;
@@ -490,3 +490,123 @@ do $$ declare f text; begin
     execute 'revoke execute on function public.' || f || ' from public, anon, authenticated';
   end loop;
 end $$;
+
+-- =====================================================================
+-- „Cała Nomina” na stronie Start (od wersji 1.6.0)
+-- Łączne liczby dla wszystkich kont razem — bez nicków i bez wyników pojedynczych osób.
+-- Każdy zapis postępów aktualizuje krótkie podsumowanie tej osoby (progress_sum),
+-- a strona Start czyta tylko sumy — szybko, nawet przy tysiącach kont.
+-- =====================================================================
+create table if not exists public.progress_sum (
+  user_id uuid primary key references auth.users (id) on delete cascade,
+  answers bigint not null default 0,   -- wszystkie odpowiedzi tej osoby (nie maleje po wyczyszczeniu postępów)
+  known int not null default 0,        -- opanowane struktury teraz
+  days jsonb not null default '{}',    -- odpowiedzi z ostatnich 14 dni, np. {"2026-12-12": 40}
+  updated_at timestamptz not null default now()
+);
+alter table public.progress_sum enable row level security;
+-- bez zasad dostępu: tabelę czytają i zapisują tylko funkcje poniżej
+revoke all on table public.progress_sum from anon, authenticated;
+
+-- Podsumowanie jednego zapisu postępów (pola „json” i „days” to tekst JSON zapisany przez aplikację)
+create or replace function public.progress_sum_of(d jsonb, out answers bigint, out known int, out days jsonb)
+language plpgsql stable set search_path = '' as $$
+declare it jsonb; dy jsonb; ua bigint := 0; ud bigint := 0; d0 date := (now() at time zone 'Europe/Warsaw')::date;
+begin
+  known := 0; days := '{}';
+  it := (d ->> 'json')::jsonb;
+  if jsonb_typeof(it) = 'object' then
+    select coalesce(sum(least(greatest(coalesce((e.v ->> 'r')::numeric, 0), 0), 100000)
+                      + least(greatest(coalesce((e.v ->> 'w')::numeric, 0), 0), 100000)), 0),
+           count(*) filter (where coalesce((e.v ->> 's')::numeric, 0) >= 2)
+      into ua, known
+      from jsonb_each(it) as e(k, v)
+      where jsonb_typeof(e.v) = 'object';
+  end if;
+  dy := (d ->> 'days')::jsonb;
+  if jsonb_typeof(dy) = 'object' then
+    select coalesce(sum(least(x.v::bigint, 5000)), 0),
+           coalesce(jsonb_object_agg(x.k, least(x.v::bigint, 5000))
+             filter (where x.k >= to_char(d0 - 13, 'YYYY-MM-DD') and x.k <= to_char(d0 + 1, 'YYYY-MM-DD') and x.v::bigint > 0), '{}')
+      into ud, days
+      from jsonb_each_text(dy) as x(k, v)
+      where x.v ~ '^[0-9]{1,9}$' and x.k ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$';
+  end if;
+  answers := least(greatest(ua, ud), 2000000);
+  known := least(known, 5000);
+end $$;
+revoke execute on function public.progress_sum_of(jsonb) from public, anon, authenticated;
+
+create or replace function public.progress_sum_trg() returns trigger
+language plpgsql security definer set search_path = '' as $$
+begin
+  begin
+    insert into public.progress_sum as ps (user_id, answers, known, days, updated_at)
+      select new.user_id, s.answers, s.known, s.days, now() from public.progress_sum_of(new.data) s
+      on conflict (user_id) do update set answers = greatest(ps.answers, excluded.answers),
+        known = excluded.known, days = excluded.days, updated_at = now();
+  exception when others then
+    null; -- podsumowanie nigdy nie blokuje zapisu postępów
+  end;
+  return new;
+end $$;
+revoke execute on function public.progress_sum_trg() from public, anon, authenticated;
+drop trigger if exists progress_sum on public.progress;
+create trigger progress_sum after insert or update of data on public.progress
+  for each row execute function public.progress_sum_trg();
+
+-- Podsumowania dla postępów zapisanych przed tą zmianą
+do $$ declare r record; begin
+  for r in select user_id, data from public.progress loop
+    begin
+      insert into public.progress_sum as ps (user_id, answers, known, days)
+        select r.user_id, s.answers, s.known, s.days from public.progress_sum_of(r.data) s
+        on conflict (user_id) do update set answers = greatest(ps.answers, excluded.answers),
+          known = excluded.known, days = excluded.days, updated_at = now();
+    exception when others then null;
+    end;
+  end loop;
+end $$;
+
+-- Sumy dla strony Start
+create or replace function public.global_stats() returns jsonb
+language plpgsql stable security definer set search_path = '' as $$
+declare d0 date := (now() at time zone 'Europe/Warsaw')::date; k text; n bigint; dd bigint[] := '{}'; ppl bigint;
+begin
+  for i in reverse 13..0 loop
+    k := to_char(d0 - i, 'YYYY-MM-DD');
+    select coalesce(sum((s.days ->> k)::bigint), 0) into n from public.progress_sum s where s.days ? k;
+    dd := dd || n;
+  end loop;
+  k := to_char(d0, 'YYYY-MM-DD');
+  select count(*) into ppl from public.progress_sum s where s.days ? k;
+  return jsonb_build_object(
+    'answers', (select coalesce(sum(s.answers), 0) from public.progress_sum s),
+    'known', (select coalesce(sum(s.known), 0) from public.progress_sum s),
+    'today', dd[14],
+    'learners', ppl,
+    'accounts', (select count(*) from public.profiles),
+    'duels', (select count(*) from public.duels where status = 'done'),
+    'days', to_jsonb(dd),
+    'day', k,
+    'at', now());
+end $$;
+revoke execute on function public.global_stats() from public;
+grant execute on function public.global_stats() to anon, authenticated;
+
+-- =====================================================================
+-- Aktualizacja 1.8.0: działy „Mięśnie” i „Nerwy i naczynia” w rankingu i pojedynkach.
+-- Na istniejącej bazie wystarczy uruchomić cały ten plik jeszcze raz — można to robić wielokrotnie.
+-- =====================================================================
+do $$
+declare c record;
+begin
+  for c in select conrelid::regclass::text as t, conname from pg_constraint
+    where contype = 'c' and conrelid in ('public.stats'::regclass, 'public.duels'::regclass)
+      and pg_get_constraintdef(oid) like '%sec%' and pg_get_constraintdef(oid) like '%kosci%'
+  loop
+    execute format('alter table %s drop constraint %I', c.t, c.conname);
+  end loop;
+end $$;
+alter table public.stats add constraint stats_sec_check check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy'));
+alter table public.duels add constraint duels_sec_check check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy'));

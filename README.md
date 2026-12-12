@@ -21,8 +21,9 @@ pojawi się tam z ikoną logo.
 Na rycinie albo na zdjęciu prawdziwego preparatu pojawia się szpilka, a Ty podajesz nazwę wskazanej struktury — po łacinie, po polsku albo po angielsku
 (możesz wybrać jeden język albo parę: łacina i polski, polski i angielski).
 Nomina od razu sprawdza odpowiedź i pokazuje poprawną nazwę, a struktury, które sprawiają Ci trudność,
-wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
-**Kości** (osteologia), **Więzadła** (syndesmologia) i **Mięśnie** (miologia).
+wracają częściej. Do nauki jest prawie 950 struktur w czterech działach:
+**Kości** (osteologia), **Więzadła** (syndesmologia), **Mięśnie** (miologia) oraz **Nerwy i naczynia**
+(tętnice, żyły i nerwy obwodowe).
 
 ## Tryby nauki
 
@@ -32,7 +33,12 @@ wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
   ile dziś i w ostatnich 14 dniach, ile jest kont, opanowanych struktur i rozegranych pojedynków.
 - **Szpilki** — rozpoznawanie struktur: wpisujesz nazwę, wybierasz z czterech odpowiedzi albo wskazujesz szpilkę na rycinie.
 - **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów.
-- **Atlas** — ryciny z ponumerowanymi strukturami, wyszukiwarka i podświetlanie (np. wszystkie kolce na miednicy).
+- **Atlas** — zaczyna się od **spisu**: każda kość, staw i grupa mięśni to karta z miniaturą, liczbą rycin i paskiem postępu,
+  ułożona według okolic ciała, z wyszukiwarką. Na rycinie każdy numer ma **opis do nauki** — przyczepy, czynność
+  i unerwienie mięśni, przyczepy i funkcja więzadeł, co przechodzi przez otwory kości — oraz listę „Też na:” z innymi
+  rycinami tej struktury. Ryciny i zdjęcia można **powiększać** (do 800%) i przesuwać, oglądać na **pełnym ekranie**,
+  przechodzić **po kolei** jak fiszki (z ukrytymi nazwami najpierw zgadujesz) i podświetlać szukane struktury
+  (np. wszystkie kolce na miednicy). Na komputerze działają skróty: strzałki, Shift ze strzałką, + i −, F, H oraz /.
 - **Struktury** — ćwiczenie, do której kości, stawu lub grupy mięśni należy dana struktura.
 - **Postępy** — co już umiesz, co trzeba powtórzyć, kalendarz nauki z ostatnich miesięcy, historia kolokwiów i seria dni nauki.
 
@@ -65,6 +71,29 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 - Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
 ## Co nowego
+
+**1.8.0**
+- Nowy dział **Nerwy i naczynia**: 35 rycin Graya oczyszczonych z podpisów i 397 szpilek — 276 tętnic, żył i nerwów
+  w 17 grupach: tętnice głowy, szyi i mózgowia, żyły głowy i szyi, nerwy czaszkowe, splot szyjny, tętnice klatki
+  piersiowej, aorta brzuszna, tętnice miednicy, żyły tułowia, tętnice i żyły kończyn oraz sploty ramienny, lędźwiowy
+  i krzyżowy. Każda struktura ma nazwę łacińską, polską i angielską, a każda grupa — krótki opis w Atlasie.
+- Nowy dział działa wszędzie: Szpilki, Kolokwium, Atlas ze spisem, Struktury, pytanie dnia, Postępy, ranking
+  i pojedynki. Ma fioletowy akcent, który można zmienić w „Wyglądzie”.
+
+**1.7.0**
+- **Nowy Atlas ze spisem**: Atlas otwiera się spisem kart — każda grupa z miniaturą, liczbą rycin i paskiem postępu,
+  ułożona według okolic ciała. Wyszukiwarka w spisie od razu pokazuje, w których grupach jest szukana struktura,
+  a przycisk „Spis” zawsze do niego wraca.
+- **Opisy do nauki**: każda kość, staw i grupa mięśni ma krótki opis, a każda z 668 struktur — notatkę: przyczepy,
+  czynność i unerwienie mięśni, przyczepy i funkcja więzadeł, co przechodzi przez otwory i kanały kości. Kliknięcie
+  numeru na rycinie rozwija opis w legendzie, razem z „Też na:” — innymi rycinami z tą samą strukturą.
+- **Powiększanie i pełny ekran**: ryciny i zdjęcia powiększysz do 800% (przyciski pod obrazem, Ctrl z kółkiem myszy,
+  dwa palce albo podwójne stuknięcie) i przesuniesz, a numery zostają czytelne. Na pełnym ekranie karta struktury jest obok.
+- **Po kolei, jak fiszki**: „Po kolei” prowadzi przez wszystkie numery na rycinie; z „ukryj nazwy” najpierw zgadujesz,
+  potem odsłaniasz nazwę. Skróty na komputerze: strzałki — następna struktura, Shift ze strzałką — następna rycina,
+  + i − powiększenie, F pełny ekran, H ukrywanie nazw, / szukanie.
+- **Więcej zdjęć stawów**: w Więzadłach 9 nowych zdjęć preparatów z 30 szpilkami — staw kolanowy z pięciu stron
+  (więzadła krzyżowe, łąkotki, więzadła poboczne), staw łokciowy, staw skokowy od strony przyśrodkowej i więzadła ręki.
 
 **1.6.0**
 - **Strona Start**: nowa pierwsza zakładka — powitanie z dzisiejszymi odpowiedziami i serią dni nauki, przycisk
@@ -190,7 +219,7 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Anatomography).
   Ryciny przycięte, część przebarwiona, część wyostrzona na podstawie oryginałów w wyższej rozdzielczości albo powiększona;
   zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
-- **Ryciny Graya** — wszystkie ryciny więzadeł i mięśni oraz ryciny kości podpisane „rycina Graya”:
+- **Ryciny Graya** — wszystkie ryciny więzadeł, mięśni, nerwów i naczyń oraz ryciny kości podpisane „rycina Graya”:
   H. Gray, *Anatomy of the Human Body* (1918), domena publiczna, przez
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
   Oryginalne podpisy usunięte, ryciny przycięte i powiększone.
@@ -207,4 +236,5 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 - **GIF-y** w pojedynkach wyszukuje i dostarcza [GIPHY](https://giphy.com).
 - **Logo Nominy** — znak Poziomka Studio; nie jest objęte licencjami rycin.
 
-Szpilki i podpisy na rycinach i zdjęciach rysuje aplikacja.
+Szpilki i podpisy na rycinach i zdjęciach rysuje aplikacja. Opisy struktur w Atlasie zostały napisane dla Nominy jako
+skrót do nauki — szczegóły i wyjątki sprawdzaj w podręczniku.
