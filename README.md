@@ -28,6 +28,8 @@ wracają częściej. Do nauki jest ponad 600 struktur w trzech działach:
 
 - **Start** — strona na wejście: dzisiejsze odpowiedzi i seria dni nauki, przycisk „Kontynuuj” do ostatniego trybu,
   **pytanie dnia** w każdym dziale (to samo dla wszystkich), powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości.
+  Na stronie internetowej Start pokazuje też **Całą Nominę**: ile odpowiedzi padło od początku u wszystkich osób z kontem,
+  ile dziś i w ostatnich 14 dniach, ile jest kont, opanowanych struktur i rozegranych pojedynków.
 - **Szpilki** — rozpoznawanie struktur: wpisujesz nazwę, wybierasz z czterech odpowiedzi albo wskazujesz szpilkę na rycinie.
 - **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów.
 - **Atlas** — ryciny z ponumerowanymi strukturami, wyszukiwarka i podświetlanie (np. wszystkie kolce na miednicy).
@@ -57,7 +59,8 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 - Inni widzą tylko Twój **nick, zdjęcie profilowe, wyniki w rankingu** oraz to, czy **jesteś teraz w aplikacji**
   (zielona kropka — potrzebna, żeby można było wyzwać Cię na pojedynek).
 - **E-mail nigdy nie jest pokazywany** — służy wyłącznie do logowania i resetu hasła.
-- Szczegółowe postępy widzisz tylko Ty.
+- Szczegółowe postępy widzisz tylko Ty. Na stronie Start pokazujemy tylko **łączne liczby dla wszystkich kont razem**
+  (np. ile odpowiedzi padło od początku) — bez nicków i bez wyników pojedynczych osób.
 - Konto możesz w każdej chwili usunąć (**Konto → Ustawienia → Usuń konto**) — razem z postępami, zdjęciem, pojedynkami i wpisem w rankingu.
 - Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
@@ -66,8 +69,11 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 **1.6.0**
 - **Strona Start**: nowa pierwsza zakładka — powitanie z dzisiejszymi odpowiedziami i serią dni nauki, przycisk
   „Kontynuuj” do ostatniego trybu, a pod spodem powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości.
+  Od grudnia do Trzech Króli Start jest świąteczny: lampki, choinka i śnieg (kliknięcie choinki gasi i zapala lampki).
 - **Pytanie dnia**: codziennie jedno pytanie w każdym dziale, to samo dla wszystkich. Odpowiedź liczy się do postępów,
   a trafienia dzień po dniu budują osobną serię pytań dnia.
+- **Cała Nomina**: na Starcie łączne liczby wszystkich osób z kontem — odpowiedzi od początku, dziś i w ostatnich 14 dniach,
+  konta, opanowane struktury i rozegrane pojedynki. Tylko sumy, bez nicków i bez wyników pojedynczych osób.
 - Na telefonie konto jest teraz pod ikonką u góry, obok „Wyglądu”, więc dolny pasek mieści Start i wszystkie tryby.
 
 **1.5.0**

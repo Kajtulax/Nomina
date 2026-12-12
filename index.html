@@ -1056,6 +1056,53 @@ main.view:focus{outline:none}
 body.in-exam #sect{opacity:.45;pointer-events:none}
 
 /* ---- „Dzisiaj” w pasku bocznym (tylko komputer) ---- */
+/* ---- Start: święta (1 grudnia – 6 stycznia) ---- */
+:root{--xm-1:#ff5a4e;--xm-2:#ffc93c;--xm-3:#54d68a;--xm-4:#5aa9ff;--xm-5:#ff7dc4;--xm-bg1:#163a2c;--xm-bg2:#10243a;--xm-edge:#24503d;--xm-wire:#6f8a7c;--xm-fg:#f5f1e8;--xm-muted:#bccbc3;--xm-glow:#fff6d2;--xm-bulb-off1:#bdb48a;--xm-bulb-off2:#6f6a4c}
+.s-top{position:relative}
+#s-head.xmas{--fg:var(--xm-fg);--muted:var(--xm-muted);color:var(--fg);background:radial-gradient(120% 90% at 85% 110%,rgba(255,201,60,.14),transparent 60%),linear-gradient(165deg,var(--xm-bg1),var(--xm-bg2));border-color:var(--xm-edge);padding-top:54px;padding-right:150px}
+.xm{position:absolute;inset:0;border-radius:16px;overflow:hidden;pointer-events:none;z-index:0}
+#s-head.xmas>*{position:relative;z-index:1}
+.xm-lights{position:absolute;top:0;left:12px;right:12px;height:44px;display:flex}
+@media (min-width:761px){.xm-lights{right:142px}#s-head.xmas{min-height:170px}}
+.xm-seg{flex:1 1 0;position:relative;min-width:0}
+.xm-seg svg{position:absolute;left:0;top:0;width:100%;height:22px;overflow:visible}
+.xm-seg path{fill:none;stroke:var(--xm-wire);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.xm-b{position:absolute;left:50%;top:16px;width:9px;height:13px;margin-left:-4.5px;border-radius:50% 50% 50% 50%/42% 42% 58% 58%;background:var(--c);box-shadow:0 0 10px 2px color-mix(in oklab,var(--c) 65%,transparent);transform:rotate(var(--r));transform-origin:50% 0;animation:xmTw 2.2s ease-in-out var(--d) infinite}
+.xm-b::before{content:"";position:absolute;left:2px;top:-3px;width:5px;height:4px;border-radius:1px;background:#2a332e}
+@keyframes xmTw{0%,100%{opacity:1}50%{opacity:.5;box-shadow:0 0 4px 0 color-mix(in oklab,var(--c) 40%,transparent)}}
+.xm-snow i{position:absolute;top:-8px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.75;animation:xmFall var(--t) linear var(--d) infinite}
+@keyframes xmFall{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:.8}85%{opacity:.6}100%{transform:translate3d(var(--dx),300px,0);opacity:0}}
+.xm-tree{position:absolute;right:30px;bottom:3px;width:84px;height:143px;padding:0;border:0;background:none;cursor:pointer;pointer-events:auto;border-radius:12px}
+.xm-tree img{display:block;width:100%;height:100%;filter:drop-shadow(0 0 9px rgba(255,201,60,.3));transition:transform .25s,filter .3s;transform-origin:50% 92%;user-select:none;-webkit-user-drag:none}
+.xm-tree:hover img{transform:translateY(-2px)}
+.xm-tree.wig img{animation:xmWig .55s ease-in-out}
+@keyframes xmWig{20%{transform:rotate(-3deg)}50%{transform:rotate(2.5deg)}80%{transform:rotate(-1deg)}100%{transform:rotate(0)}}
+.xm-tree .sp{position:absolute;left:49.1%;top:8.2%;width:52%;aspect-ratio:1;pointer-events:none;transform:translate(-50%,-50%) scale(.6);
+  background:linear-gradient(90deg,transparent 47%,var(--xm-glow) 50%,transparent 53%),linear-gradient(0deg,transparent 47%,var(--xm-glow) 50%,transparent 53%);
+  -webkit-mask:radial-gradient(closest-side,#000 15%,transparent);mask:radial-gradient(closest-side,#000 15%,transparent);animation:xmSp 3.6s ease-in-out infinite}
+@keyframes xmSp{0%,100%{opacity:.15;transform:translate(-50%,-50%) scale(.5) rotate(0)}50%{opacity:.95;transform:translate(-50%,-50%) scale(1) rotate(45deg)}}
+.xm-halo{position:absolute;right:-12px;bottom:-30px;width:190px;height:200px;background:radial-gradient(closest-side,rgba(255,201,60,.2),rgba(255,201,60,.07) 55%,transparent);transition:opacity .4s}
+.xm-drift{position:absolute;right:6px;bottom:0;width:132px;height:19px;overflow:visible;pointer-events:none}
+.xm-drift .d1{fill:url(#xm-dg)}
+.xm-drift .d2{fill:none;stroke:#fff;stroke-width:1.3;stroke-linecap:round;opacity:.7;vector-effect:non-scaling-stroke}
+.xm.off .xm-drift{opacity:.82}
+.xm-tree .tg{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,var(--xm-glow) 0 20%,color-mix(in oklab,var(--xm-2) 60%,transparent) 42%,transparent 70%);animation:xmGl 2.4s ease-in-out var(--d) infinite}
+@keyframes xmGl{0%,100%{opacity:1}50%{opacity:.3}}
+.xm.off .xm-b{background:color-mix(in oklab,var(--c) 28%,#33423b);box-shadow:none;animation:none}
+.xm.off .xm-tree img{filter:brightness(.8) saturate(.88)}
+.xm.off .xm-halo,.xm.off .xm-tree .sp{opacity:0;animation:none}
+.xm.off .xm-tree .tg{width:5.6%;animation:none;background:radial-gradient(circle at 40% 35%,var(--xm-bulb-off1),var(--xm-bulb-off2) 75%)}
+@media (max-width:1279px){.xm-seg:nth-child(n+13){display:none}}
+@media (max-width:760px){
+  #s-head.xmas{padding-top:50px;padding-right:16px}
+  #s-head.xmas>.status,#s-head.xmas>.body{margin-right:78px}
+  .xm-seg:nth-child(n+9){display:none}
+  .xm-tree{right:14px;bottom:3px;width:57px;height:97px}
+  .xm-drift{right:-3px;width:92px;height:14px}
+  .xm-halo{width:130px;height:150px;right:-16px;bottom:-24px}
+}
+@media (prefers-reduced-motion:reduce){.xm-b,.xm-tree .tg,.xm-tree .sp,.xm-tree.wig img,.xm-snow i{animation:none}.xm-tree img{transition:none}.xm-snow i{top:auto;bottom:calc(var(--t)*7px);opacity:.5}}
 /* ---- Start (1.6.0) ---- */
 #s-head{position:static}
 @media (min-width:761px){#s-plate{max-height:min(calc(100vh - 300px),560px)}}
@@ -1084,6 +1131,35 @@ body.in-exam #sect{opacity:.45;pointer-events:none}
   .acctbtn[data-badge]::after{top:-5px;right:-5px}
 }
 @media (max-width:400px){.topctl:has(.acctbtn:not([hidden])) .sect button::before{display:none}}
+/* ---- Cała Nomina (1.6.0) ---- */
+.s-glob{display:flex;flex-direction:column;gap:12px}
+#s-gt{grid-template-columns:repeat(3,minmax(0,1fr))}
+#s-gt .tile em{display:block}
+#s-gt .g-big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:28px;align-items:end}
+#s-gt .g-txt{display:flex;flex-direction:column;gap:6px;min-width:0}
+#s-gt .g-big b{font-size:calc(46px*var(--fz));letter-spacing:-.035em}
+.g-chart{margin:0;min-width:0;width:100%;max-width:440px;justify-self:end}
+.g-bars{display:flex;align-items:stretch;justify-content:space-between;gap:3px;height:76px;border-bottom:1px solid var(--hair)}
+.g-bars i{flex:1 1 0;min-width:0;max-width:24px;display:flex;align-items:flex-end;cursor:default}
+.g-bars i::before{content:"";display:block;width:100%;height:var(--h);border-radius:4px 4px 0 0;background:color-mix(in oklab,var(--pin) 40%,var(--card))}
+.g-bars i.on::before{background:color-mix(in oklab,var(--pin) 68%,var(--card))}
+.g-bars i.td::before{background:var(--pin)}
+.g-bars i.z::before{display:none}
+.g-cap{margin-top:6px;font:500 calc(12.5px*var(--fz)) var(--ui);color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:760px){
+  /* telefon: wielki kafelek na górze, pod nim trzy wiersze „nazwa — liczba” (liczby nigdy się nie ścisną) */
+  #s-gt{grid-template-columns:minmax(0,1fr)}
+  #s-gt .tile:not(.g-big){flex-direction:row;align-items:baseline;justify-content:space-between;gap:12px;padding:12px 14px}
+  #s-gt .tile:not(.g-big) span{font-size:calc(13.5px*var(--fz))}
+  #s-gt .tile:not(.g-big) b{font-size:calc(22px*var(--fz));white-space:nowrap}
+  #s-gt .tile em{display:none}
+  #s-gt .g-big{grid-template-columns:minmax(0,1fr);row-gap:12px}
+  .g-chart{max-width:none}
+  #s-gt .g-big em{display:block}
+  #s-gt .g-big b{font-size:calc(36px*var(--fz))}
+  .g-bars{height:60px}
+  .g-cap{text-align:left}
+}
 .sday{display:none}
 @media (min-width:1280px){
   .sday{order:4;margin-top:auto;position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:3px;align-items:end;padding:12px;border:1px solid var(--hair);border-radius:12px;
@@ -1330,13 +1406,17 @@ apply();
   </header>
 
   <main class="view" id="v-start">
-    <section class="panel" id="s-head"></section>
+    <div class="s-top"><section class="panel" id="s-head"></section><div class="xm" id="s-xm" hidden></div></div>
     <h2 class="s-h" id="s-h">Pytanie dnia</h2>
     <div class="cols" id="s-cols">
       <div class="stage" id="s-stage"><svg class="plate" id="s-plate" role="img" aria-label="Rycina ze wskazaną strukturą"></svg><p class="cap" id="s-cap"></p></div>
       <section class="panel" id="s-panel" aria-live="polite"></section>
     </div>
     <div class="tiles" id="s-cards"></div>
+    <section class="s-glob" id="s-glob" aria-labelledby="s-gh" hidden>
+      <h2 class="s-h" id="s-gh">Cała Nomina <span>wszystkie konta razem</span></h2>
+      <div class="tiles" id="s-gt"></div>
+    </section>
     <div class="k-tip" id="s-news"></div>
   </main>
 
@@ -3350,8 +3430,9 @@ const NI={
 };
 // najnowsza wersja na początku; sb:1 = tylko gdy są konta (wersja na GitHub Pages)
 const NEWS=[{v:'1.6.0',items:[
-  {ic:'home',t:'Strona Start',d:'Nowa pierwsza zakładka: powitanie z dzisiejszymi odpowiedziami i serią dni nauki, przycisk „Kontynuuj” do ostatniego trybu, a pod spodem powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości.'},
+  {ic:'home',t:'Strona Start',d:'Nowa pierwsza zakładka: powitanie z dzisiejszymi odpowiedziami i serią dni nauki, przycisk „Kontynuuj” do ostatniego trybu, a pod spodem powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości. Od grudnia do Trzech Króli Start jest świąteczny: lampki, choinka i śnieg — kliknięcie choinki gasi i zapala lampki.'},
   {ic:'pin',t:'Pytanie dnia',d:'Codziennie jedno pytanie w każdym dziale — to samo dla wszystkich. Odpowiedź liczy się do postępów, a trafienia dzień po dniu budują osobną serię pytań dnia.'},
+  {ic:'globe',t:'Cała Nomina',d:'Na stronie Start widać, ile odpowiedzi padło od początku u wszystkich osób z kontem, ile dziś i w ostatnich 14 dniach, a także ile jest kont, opanowanych struktur i rozegranych pojedynków. Tylko łączne liczby — bez nicków i bez wyników pojedynczych osób.',sb:1},
   {ic:'user',t:'Konto u góry na telefonie',d:'Na telefonie ikonka konta jest teraz w górnym pasku, obok „Wyglądu” — dolny pasek mieści Start i wszystkie tryby.',sb:1}
 ]},{v:'1.5.0',items:[
   {ic:'image',t:'Zdjęcia więzadeł i mięśni',d:'Przełącznik „Ryciny | Zdjęcia” działa teraz także w Więzadłach i Mięśniach — w Szpilkach, Kolokwium i Atlasie. 50 zdjęć prawdziwych preparatów mięśni (głowa, szyja, grzbiet, brzuch, kończyny) z 235 szpilkami i 5 zdjęć stawów ze szpilkami na więzadłach. Postępy są wspólne z rycinami, a każdy dział pamięta własny wybór. Pod każdym zdjęciem widać, kto je zrobił.'}
@@ -3500,7 +3581,7 @@ function legalHTML(v){
 <li>pojedynki: z kim grasz, poprawność i czas odpowiedzi oraz wysłane reakcje;</li>
 <li>datę założenia konta.</li></ul>
 <h3>Co widzą inni</h3>
-<p>Twój nick, zdjęcie profilowe, wyniki w rankingu i to, czy jesteś teraz w aplikacji. Ranking jest publiczny — może go zobaczyć każdy, kto otworzy Nominę, także bez konta. Przeciwnik widzi przebieg i wynik waszego pojedynku. <b>Adres e-mail nigdy nie jest pokazywany.</b> Szczegółowe postępy widzisz tylko Ty.</p>
+<p>Twój nick, zdjęcie profilowe, wyniki w rankingu i to, czy jesteś teraz w aplikacji. Ranking jest publiczny — może go zobaczyć każdy, kto otworzy Nominę, także bez konta. Przeciwnik widzi przebieg i wynik waszego pojedynku. <b>Adres e-mail nigdy nie jest pokazywany.</b> Szczegółowe postępy widzisz tylko Ty. Na stronie Start pokazujemy tylko łączne liczby dla wszystkich kont razem (np. ile odpowiedzi padło od początku) — bez nicków i bez wyników pojedynczych osób.</p>
 <h3>Po co i na jakiej podstawie</h3>
 <ul><li>prowadzenie konta, zapisywanie postępów, ranking i pojedynki — to usługa, o którą prosisz, zakładając konto (art. 6 ust. 1 lit. b RODO — wykonanie umowy);</li>
 <li>bezpieczeństwo, zapobieganie nadużyciom (np. oszukiwaniu w rankingu) i odpowiadanie na zgłoszenia — nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO).</li></ul>
@@ -3678,6 +3759,52 @@ function switchSec(v){
   gAsk=false;pInit();aInit();applySecUI();show(TAB);
 }
 
+
+// ---------- święta na stronie Start (1 grudnia – 6 stycznia) ----------
+const xmSeason=()=>{const d=new Date(),m=d.getMonth();return m===11||(m===0&&d.getDate()<=6)};
+const xmLit=()=>LS.get('nomina-xmas','on')!=='off';
+function xmNote(d){
+  const m=d.getMonth(),n=d.getDate();
+  if(m===11&&n<24){const k=24-n;return ` · do Wigilii ${k} ${plDni(k)}`}
+  if(m===11&&n===24)return ' · Wigilia';
+  if(m===11&&(n===25||n===26))return ' · Boże Narodzenie';
+  if(m===11&&n===31)return ' · Sylwester';
+  if(m===0&&n===1)return ' · Nowy Rok';
+  if(m===0&&n===6)return ' · Trzech Króli';
+  return '';
+}
+function xmHello(d){const m=d.getMonth(),n=d.getDate();return m===11&&n>=24&&n<=26?'Wesołych świąt':(m===11&&n===31)||(m===0&&n===1)?'Szczęśliwego Nowego Roku':''}
+const XMC=['var(--xm-1)','var(--xm-2)','var(--xm-3)','var(--xm-4)','var(--xm-5)'];
+// choinka: obraz img/xm_tree.webp; na jej żaróweczkach (pozycje w % obrazu) migoczące światełka, po zgaszeniu przygasają
+const XMB=[[62.5,25.9],[55.2,30.5],[43.8,33.5],[74.6,44.3],[52.3,47.2],[62.3,48.1],[33.6,49],[32.7,51.2],[84,58.1],[70.5,60.7],[35.1,65.5],[55.9,65.7],[20.3,67.7]];
+function xmTree(){
+  return '<img src="img/xm_tree.webp" alt="" width="177" height="300" draggable="false">'
+    +XMB.map(([x,y],i)=>`<i class="tg" style="left:${x}%;top:${y}%;--d:${(i*.61%2.4).toFixed(2)}s"></i>`).join('')
+    +'<i class="sp"></i>';
+}
+function xmBuild(el){
+  let h='<div class="xm-lights" aria-hidden="true">';
+  for(let i=0;i<16;i++)h+=`<span class="xm-seg"><svg viewBox="0 0 100 22" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 3Q50 30 100 3"/></svg><i class="xm-b" style="--c:${XMC[i%5]};--d:${(i*.53%2.4).toFixed(2)}s;--r:${i%2?7:-7}deg"></i></span>`;
+  h+='</div><div class="xm-snow" aria-hidden="true">';
+  for(let i=0;i<18;i++){const x=(i*37+11)%100,t=9+(i*7%6),dl=-(i*1.7%t),sz=2+(i%3);h+=`<i style="left:${x}%;--t:${t}s;--d:${dl.toFixed(1)}s;--s:${sz}px;--dx:${i%2?14:-12}px"></i>`}
+  h+='</div><div class="xm-halo" aria-hidden="true"></div><button type="button" class="xm-tree" data-act="xmToggle"></button>'
+    +'<svg class="xm-drift" viewBox="0 0 140 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="xm-dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6fafc"/><stop offset="1" stop-color="#b9c9d4"/></linearGradient></defs>'
+    +'<path class="d1" d="M2 20C8 13 20 10 34 11C46 5 62 3 74 6C88 2 106 4 116 9C127 10 135 15 138 20Z"/><path class="d2" d="M28 14.5C37 11 47 9.5 57 9.5M92 7.5C101 7 109 8.5 114 11"/></svg>';
+  el.innerHTML=h;el.querySelector('.xm-tree').innerHTML=xmTree();
+}
+function xmSync(){
+  const el=$('#s-xm'),hd=$('#s-head');if(!el||!hd)return;
+  const on=xmSeason();hd.classList.toggle('xmas',on);el.hidden=!on;if(!on)return;
+  if(!el.firstChild)xmBuild(el);
+  const lit=xmLit(),b=el.querySelector('.xm-tree');
+  el.classList.toggle('off',!lit);
+  b.setAttribute('aria-pressed',lit);b.setAttribute('aria-label','Lampki świąteczne');b.title=lit?'Zgaś lampki':'Zapal lampki';
+}
+Object.assign(ACT,{xmToggle(){
+  LS.set('nomina-xmas',xmLit()?'off':'on');xmSync();
+  const b=$('#s-xm .xm-tree');if(b){b.classList.remove('wig');void b.offsetWidth;b.classList.add('wig');b.addEventListener('animationend',()=>b.classList.remove('wig'),{once:true})}
+}});
+
 // ================= START (1.6.0) =================
 // Pytanie dnia: jedna szpilka na dzień w każdym dziale, ta sama dla wszystkich (wybór z daty i działu, bez losowania).
 // Odpowiedź liczy się do postępów jak w Szpilkach; wynik dnia i seria trafień są w pamięci przeglądarki (nomina-qod).
@@ -3699,21 +3826,22 @@ function qodSave(it,ok,x){
   q[SEC]=Object.assign({d:today(),k:it.key,p:it.plate.id,ok:ok?1:0,s:ok?(o.last===yday()?(o.s||0):0)+1:0,last:ok?today():(o.last||'')},x);
   LS.set('nomina-qod',q);
 }
-function sRender(fresh){sHead();sQ(fresh);sTiles()}
+function sRender(fresh){sHead();sQ(fresh);sTiles();gDraw();gLoad()}
 // po odpowiedzi fokus na pierwszy przycisk wyniku (pole z odpowiedzią znika)
 function sFocus(){const b=$('#s-panel .row button');if(b)b.focus({preventScroll:true})}
 function sHead(){
   const el=$('#s-head');if(!el)return;
   const d=new Date(),h=d.getHours(),td=prog.days[today()]||0,sk=dayStreak(),any=Object.keys(prog.items).length>0;
   const nick=acct.on&&acct.me&&acct.me.nick;
-  const hi=(h>=5&&h<11?'Dzień dobry':h>=11&&h<18?'Cześć':'Dobry wieczór')+(nick?', '+esc(nick):'');
+  const xs=xmSeason(),hi=((xs&&xmHello(d))||(h>=5&&h<11?'Dzień dobry':h>=11&&h<18?'Cześć':'Dobry wieczór'))+(nick?', '+esc(nick):'');
   const dn=DNI[d.getDay()],last=TABN[set.last]?set.last:'szpilki';
   const st=td?`Dziś <b>${td}</b> ${plOdp(td)}`+(sk>1?` · <b>${sk}</b> ${plDni(sk)} nauki z rzędu`:'')+'.'
     :sk?`<b>${sk}</b> ${plDni(sk)} nauki z rzędu — odpowiedz dziś choć na jedno pytanie, żeby nie przerwać serii.`
     :any?'Dziś jeszcze bez odpowiedzi. Zacznij od pytania dnia.':'Witaj w Nominie! Zacznij od pytania dnia albo od razu poćwicz w Szpilkach.';
   const what=esc(TX.name)+(hasFoto()?' · '+(isFoto()?'zdjęcia':'ryciny'):'');
-  panel(el,{calm:true,label:dn.charAt(0).toUpperCase()+dn.slice(1)+', '+d.getDate()+' '+MGEN[d.getMonth()],term:hi,status:st,
+  panel(el,{calm:true,label:dn.charAt(0).toUpperCase()+dn.slice(1)+', '+d.getDate()+' '+MGEN[d.getMonth()]+(xs?xmNote(d):''),term:hi,status:st,
     body:`<div class="row"><button class="go" data-act="tab" data-t="${any?last:'szpilki'}" data-primary>${any?'Kontynuuj: '+TABN[last]:'Zacznij w Szpilkach'}</button><span class="note">${what}</span></div>`});
+  xmSync();
 }
 function sQ(fresh){
   const el=$('#s-panel'),done=qodGet(),d=new Date();
@@ -3796,6 +3924,65 @@ Object.assign(ACT,{
   },
   sDuels(){acct.view='pojedynki';go('konto')}
 });
+
+// ================= CAŁA NOMINA (1.6.0) =================
+// Łączne liczby wszystkich kont (funkcja global_stats w bazie kont): bez nicków i bez wyników pojedynczych osób.
+// Pobierane najwyżej co 2 minuty i zapamiętywane w przeglądarce, żeby Start pokazał je od razu.
+const G={d:null,t:0,next:0,ok:true,busy:false};
+{const c=LS.get('nomina-glob',null);if(c&&c.d&&typeof c.d==='object'&&typeof c.t==='number')Object.assign(G,{d:c.d,t:c.t,next:c.t+120000})}
+async function gLoad(){
+  if(!SB||G.busy||Date.now()<G.next)return;
+  G.busy=true;G.next=Date.now()+120000;
+  try{
+    const d=await sbReq('/rest/v1/rpc/global_stats',{method:'POST',auth:false,body:{}});
+    if(d&&typeof d==='object'&&typeof d.answers==='number'){G.d=d;G.t=Date.now();LS.set('nomina-glob',{d,t:G.t})}
+    G.ok=true;
+  }catch(e){G.ok=false}
+  G.busy=false;
+  if(TAB==='start')gDraw();
+}
+const gN=x=>Math.max(0,Math.round(+x||0));
+const gF=x=>gN(x).toLocaleString('pl-PL');
+const gC=x=>gN(x)>=1e7?new Intl.NumberFormat('pl-PL',{notation:'compact',maximumFractionDigits:1}).format(gN(x)):gF(x);
+const gDay=d=>d.getDate()+' '+MGEN[d.getMonth()];
+// dni wykresu: od 13 dni temu do dziś; zapamiętane wczoraj liczby przesuwają się o dzień
+function gDays(d){
+  let v=Array.isArray(d.days)?d.days.slice(-14).map(gN):[];
+  while(v.length<14)v.unshift(0);
+  const lag=d.day?Math.round((new Date(today()+'T12:00')-new Date(d.day+'T12:00'))/864e5):0;
+  if(lag>0)v=v.slice(Math.min(lag,14)).concat(Array(Math.min(lag,14)).fill(0));
+  return {v,lag};
+}
+function gCapDefault(){const a=new Date();a.setDate(a.getDate()-13);return gDay(a)+' – dziś'}
+function gDraw(){
+  const box=$('#s-glob'),el=$('#s-gt');if(!box||!el)return;
+  const d=G.d,on=!!(SB&&d&&(G.ok||Date.now()-G.t<36e5));
+  box.hidden=!on;if(!on)return;
+  const {v,lag}=gDays(d),td=lag>0?0:gN(d.today),lr=lag>0?0:gN(d.learners),mx=Math.max(1,...v);
+  const t0=new Date();
+  const lab=v.map((x,i)=>{const a=new Date(t0);a.setDate(a.getDate()-(13-i));return i===13?'dziś':gDay(a)});
+  const bars=v.map((x,i)=>`<i class="${i===13?'td':''}${x?'':' z'}" data-i="${i}" data-v="${x}" style="--h:${x?Math.max(4,Math.round(x/mx*100)):0}%"></i>`).join('');
+  const aria='Odpowiedzi wszystkich kont w ostatnich 14 dniach: '+v.map((x,i)=>lab[i]+' '+gF(x)).join(', ')+'.';
+  const today_=td?`Dziś ${gF(td)} ${plOdp(td)} od ${gF(lr)} ${lr===1?'osoby':'osób'}.`:'Dziś jeszcze nikt nie odpowiadał — możesz być pierwszą osobą.';
+  const h=`<div class="tile g-big"><div class="g-txt"><span>Odpowiedzi wszystkich od początku</span><b>${gF(d.answers)}</b><em>${today_}</em></div>`
+    +`<figure class="g-chart"><div class="g-bars" role="img" aria-label="${esc(aria)}">${bars}</div><figcaption class="g-cap" id="s-gcap">${gCapDefault()}</figcaption></figure></div>`
+    +`<div class="tile"><span>Osoby z kontem</span><b>${gC(d.accounts)}</b><em>uczą się w Nominie</em></div>`
+    +`<div class="tile"><span>Opanowane struktury</span><b>${gC(d.known)}</b><em>u wszystkich razem</em></div>`
+    +`<div class="tile"><span>Pojedynki na żywo</span><b>${gC(d.duels)}</b><em>rozegrane do końca</em></div>`;
+  if(el.dataset.h!==h){el.dataset.h=h;el.innerHTML=h}
+}
+// najechanie albo dotknięcie słupka: dzień i liczba w podpisie pod wykresem
+{const gt=$('#s-gt');if(gt){
+  const cap=()=>$('#s-gcap'),off=()=>{const c=cap();if(c)c.textContent=gCapDefault();$$('#s-gt .g-bars i.on').forEach(b=>b.classList.remove('on'))};
+  gt.addEventListener('pointerover',e=>{
+    const b=e.target.closest&&e.target.closest('.g-bars i');if(!b){off();return}
+    $$('#s-gt .g-bars i.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    const i=+b.dataset.i,x=+b.dataset.v,a=new Date();a.setDate(a.getDate()-(13-i));
+    const c=cap();if(c)c.textContent=(i===13?'Dziś':DNI[a.getDay()].charAt(0).toUpperCase()+DNI[a.getDay()].slice(1)+', '+gDay(a))+': '+gF(x)+' '+plOdp(x);
+  });
+  gt.addEventListener('pointerleave',off);
+}}
+setInterval(()=>{if(TAB==='start'&&!document.hidden)gLoad()},60000);
 pInit();aInit();applySecUI();acctInit();duInit();
 if(window.visualViewport){
   document.documentElement.classList.add('vv');
