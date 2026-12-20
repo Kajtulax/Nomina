@@ -32,10 +32,14 @@ wracają częściej. Do nauki jest prawie 950 struktur w czterech działach:
   Na stronie internetowej Start pokazuje też **Całą Nominę**: ile odpowiedzi padło od początku u wszystkich osób z kontem,
   ile dziś i w ostatnich 14 dniach, ile jest kont, opanowanych struktur i rozegranych pojedynków.
 - **Szpilki** — rozpoznawanie struktur: wpisujesz nazwę, wybierasz z czterech odpowiedzi albo wskazujesz szpilkę na rycinie.
-- **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów.
+  Po włączeniu **pytania dodatkowego** po nazwie pada drugie pytanie o tę strukturę — przyczepy, unerwienie, czynność,
+  co zaopatruje lub unerwia, co przechodzi przez otwór — z czterema odpowiedziami do wyboru.
+- **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów; można dodać pytanie dodatkowe
+  na każdym stanowisku (osobny wynik).
 - **Atlas** — zaczyna się od **spisu**: każda kość, staw i grupa mięśni to karta z miniaturą, liczbą rycin i paskiem postępu,
   ułożona według okolic ciała, z wyszukiwarką. Na rycinie każdy numer ma **opis do nauki** — przyczepy, czynność
-  i unerwienie mięśni, przyczepy i funkcja więzadeł, co przechodzi przez otwory kości — oraz listę „Też na:” z innymi
+  i unerwienie mięśni, przyczepy i funkcja więzadeł, co przechodzi przez otwory kości, a przy nerwach
+  i naczyniach — przebieg, gałęzie lub dopływy, co zaopatrują lub unerwiają i objawy uszkodzenia — oraz listę „Też na:” z innymi
   rycinami tej struktury. Ryciny i zdjęcia można **powiększać** (do 800%) i przesuwać, oglądać na **pełnym ekranie**,
   przechodzić **po kolei** jak fiszki (z ukrytymi nazwami najpierw zgadujesz) i podświetlać szukane struktury
   (np. wszystkie kolce na miednicy). Na komputerze działają skróty: strzałki, Shift ze strzałką, + i −, F, H oraz /.
@@ -71,6 +75,38 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 - Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
 ## Co nowego
+
+**1.11.0**
+- **Nowe zdjęcia kości i więzadeł** tam, gdzie ich brakowało: kości stępu (dwa ujęcia i otwarty staw
+  skokowy), kości ręki, okolica stawu skroniowo-żuchwowego, kość nosowa na zdjęciu czaszki,
+  a w Więzadłach — więzozrost piszczelowo-strzałkowy.
+
+**1.10.0**
+- **Zdjęcia nerwów i naczyń**: przełącznik „Ryciny | Zdjęcia” działa także w dziale Nerwy i naczynia
+  (Szpilki, Kolokwium, Atlas). 14 zdjęć prawdziwych preparatów z 36 szpilkami: tętnice szyjne i nerw błędny,
+  splot ramienny, naczynia i nerwy kończyny górnej, żyła główna dolna, okolica pośladkowa, trójkąt udowy,
+  dół podkolanowy i goleń.
+- Atlas w trybie zdjęć nie miesza już rycin z innych grup ze zdjęciami (dotyczyło też Mięśni);
+  w opisach nazwy w nagłówkach pól są pisane kursywą.
+
+**1.9.1**
+- Przejrzystsze **Postępy**: okolice ciała jako zwijane sekcje z paskiem i wynikiem (np. „Czaszka 12/129”),
+  na komputerze grupy w dwóch kolumnach, objaśnienie „Jak liczą się postępy” schowane pod jednym kliknięciem.
+  Postępy zajmują całą szerokość, tak jak inne widoki.
+
+**1.9.0**
+- **Pytanie dodatkowe przy szpilce** — jak na kolokwium: po nazwie struktury drugie pytanie o nią (przyczepy i unerwienie
+  mięśnia, funkcja więzadła, co zaopatruje tętnica, co unerwia nerw, co przechodzi przez otwór kości), cztery odpowiedzi,
+  a potem cały opis. Włącza się w ustawieniach Szpilek i przy starcie Kolokwium; w Kolokwium ma osobny wynik.
+
+**1.8.2**
+- W Atlasie każda kość, staw, grupa mięśni i grupa nerwów lub naczyń ma skróty „Zobacz też” do sąsiednich grup.
+- Grupy nerwów i naczyń mają nazwy angielskie.
+
+**1.8.1**
+- Opisy do nauki dla wszystkich 276 tętnic, żył i nerwów z działu **Nerwy i naczynia**: skąd odchodzą i jak biegną,
+  gałęzie i dopływy, co zaopatrują lub unerwiają, a przy wielu — co daje ich uszkodzenie albo ucisk.
+  Opis rozwija się w legendzie Atlasu po kliknięciu numeru na rycinie.
 
 **1.8.0**
 - Nowy dział **Nerwy i naczynia**: 35 rycin Graya oczyszczonych z podpisów i 397 szpilek — 276 tętnic, żył i nerwów
