@@ -52,7 +52,11 @@ Przy pierwszym wejściu krótki samouczek pokazuje po kolei, gdzie co jest. Przy
   Przycisk **3D** otwiera **model 3D** szkieletu i mięśni: obracasz go palcem albo myszą, klikasz kość lub mięsień
   i widzisz nazwę, zdejmujesz kolejne warstwy mięśni, a w trybach **„Wskaż kość”** i **„Wskaż mięsień”** Nomina
   podaje nazwę, a Ty wskazujesz ją na modelu.
-- **Struktury** — ćwiczenie, do której kości, stawu lub grupy mięśni należy dana struktura.
+- **Trening** — trzy ćwiczenia w jednym miejscu:
+  - **Struktury**: do której kości, stawu lub grupy mięśni należy dana nazwa;
+  - **Mięśnie**: przyczepy, czynność i unerwienie 160 mięśni, także na odwrót („które z tych mięśni unerwia nerw pachowy?”),
+    oraz tabela wszystkich mięśni, w której zakrywasz kolumny i odsłaniasz pola po kolei;
+  - **Przypadki**: 148 krótkich zagadek klinicznych, a po odpowiedzi wyjaśnienie i rycina.
 - **Postępy** — co już umiesz, co trzeba powtórzyć, kalendarz nauki z ostatnich miesięcy, historia kolokwiów i seria dni nauki.
   Struktury oznaczone **gwiazdką** (w Szpilkach i w Atlasie) czekają tu w sekcji **Zapisane** z przyciskiem „Ćwicz zapisane”.
 
@@ -89,6 +93,24 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 - Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
 ## Co nowego
+
+**4.3.0**
+- **Struktury to teraz Trening**: w jednej zakładce są trzy ćwiczenia, które wybierasz przyciskami u góry.
+- **Trening mięśni**: pytania o przyczepy, czynność i unerwienie, zawężane do okolicy ciała. Raz podajesz cechę mięśnia, raz mięsień
+  z opisu, a raz zaznaczasz wszystkie pasujące z ośmiu. Po odpowiedzi widać mięsień na rycinie i jego opis.
+- **Tabela mięśni**: wszystkie mięśnie według grup, z kolumnami, które można zakryć i odsłaniać pole po polu.
+- **Przypadki kliniczne** ze wszystkich pięciu działów. Pomyłki wracają w kolejnych rundach. Przypadki są wymyślone i służą
+  do nauki anatomii, nie są poradą medyczną.
+- Odpowiedzi ze wszystkich trzech ćwiczeń liczą się do dzisiejszego wyniku i dni nauki z rzędu. Do opanowanych struktur
+  nadal liczą się tylko Szpilki i Kolokwium.
+
+**4.2.0**
+- **Postępy ułożone od nowa**: u góry widać, ile masz opanowane, i jeden przycisk z tym, co zrobić teraz. Wszystkie liczby
+  dotyczą tego samego: wybranego działu albo wszystkich działów razem.
+- **Mapa z podpisami**: nazwy okolic i procenty stoją obok sylwetki, a szara okolica to taka, w której nic nie jest jeszcze
+  opanowane. Po kliknięciu widać grupy tej okolicy i to, jak idzie ona w innych działach.
+- **Grupy od najsłabszych**: jedna lista pokazuje, od czego zacząć, z „Ćwicz” przy każdej grupie.
+- **Wyniki kolokwiów na wykresie** i krótszy panel, zwłaszcza na telefonie.
 
 **4.1.0**
 - **Nowy wybór tematu** w Szpilkach i Kolokwium: klikasz okolicę na sylwetce, zaznaczasz działy (na przykład kości i mięśnie barku)
