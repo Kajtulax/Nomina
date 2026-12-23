@@ -28,10 +28,10 @@ create table if not exists public.progress (
   updated_at timestamptz not null default now()
 );
 
--- Statystyki do rankingu (jedna linia na dział: kości / więzadła / mięśnie / nerwy i naczynia)
+-- Statystyki do rankingu (jedna linia na dział: kości / więzadła / mięśnie / nerwy i naczynia / narządy)
 create table if not exists public.stats (
   user_id uuid not null references auth.users (id) on delete cascade,
-  sec text not null check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy')),
+  sec text not null check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy', 'narzady')),
   known int not null default 0 check (known between 0 and 5000),
   total int not null default 0 check (total between 0 and 5000),
   best_exam int not null default 0 check (best_exam between 0 and 100),
@@ -135,7 +135,7 @@ create policy "avatars: własne usuwa" on storage.objects for delete to authenti
 create table if not exists public.duels (
   id uuid primary key default gen_random_uuid(),
   kind text not null check (kind in ('invite', 'random', 'link')),
-  sec text not null check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy')),
+  sec text not null check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy', 'narzady')),
   a uuid not null references auth.users (id) on delete cascade,   -- wyzywający
   b uuid references auth.users (id) on delete cascade,            -- przeciwnik
   status text not null default 'waiting' check (status in ('waiting', 'live', 'done', 'declined', 'cancelled', 'expired')),
@@ -266,7 +266,7 @@ language plpgsql security definer set search_path = '' as $$
 declare me uuid := auth.uid(); opp uuid; seen timestamptz; d public.duels;
 begin
   if me is null then raise exception 'not_authenticated'; end if;
-  if p_kind not in ('invite', 'random', 'link') or p_sec not in ('kosci', 'wiezadla', 'miesnie', 'nerwy') then raise exception 'bad_request'; end if;
+  if p_kind not in ('invite', 'random', 'link') or p_sec not in ('kosci', 'wiezadla', 'miesnie', 'nerwy', 'narzady') then raise exception 'bad_request'; end if;
   if jsonb_typeof(p_q) is distinct from 'array' or jsonb_array_length(p_q) <> 10
      or exists (select 1 from jsonb_array_elements(p_q) x where jsonb_typeof(x) <> 'object' or coalesce(x ->> 't', '') not in ('c', 'w'))
   then raise exception 'bad_questions'; end if;
@@ -595,7 +595,7 @@ revoke execute on function public.global_stats() from public;
 grant execute on function public.global_stats() to anon, authenticated;
 
 -- =====================================================================
--- Aktualizacja 1.8.0: działy „Mięśnie” i „Nerwy i naczynia” w rankingu i pojedynkach.
+-- Aktualizacja 1.8.0 i 4.0.0: działy „Mięśnie”, „Nerwy i naczynia” oraz „Narządy” w rankingu i pojedynkach.
 -- Na istniejącej bazie wystarczy uruchomić cały ten plik jeszcze raz — można to robić wielokrotnie.
 -- =====================================================================
 do $$
@@ -608,5 +608,5 @@ begin
     execute format('alter table %s drop constraint %I', c.t, c.conname);
   end loop;
 end $$;
-alter table public.stats add constraint stats_sec_check check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy'));
-alter table public.duels add constraint duels_sec_check check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy'));
+alter table public.stats add constraint stats_sec_check check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy', 'narzady'));
+alter table public.duels add constraint duels_sec_check check (sec in ('kosci', 'wiezadla', 'miesnie', 'nerwy', 'narzady'));
