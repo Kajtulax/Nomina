@@ -13,6 +13,7 @@ Stworzone przez **Poziomka Studio**.
 ### [Otwórz Nominę →](https://nominaanatomia.pl/)
 
 Działa w przeglądarce na telefonie i komputerze — bez instalacji i bez reklam.
+Nomina działa też **bez internetu**: w oknie „Bez internetu” na dole strony pobierasz działy, których potrzebujesz.
 Na telefonie możesz dodać Nominę do ekranu głównego (w menu przeglądarki: „Dodaj do ekranu głównego”) —
 pojawi się tam z ikoną logo.
 
@@ -21,7 +22,7 @@ pojawi się tam z ikoną logo.
 Na rycinie albo na zdjęciu prawdziwego preparatu pojawia się szpilka, a Ty podajesz nazwę wskazanej struktury — po łacinie, po polsku albo po angielsku
 (możesz wybrać jeden język albo parę: łacina i polski, polski i angielski).
 Nomina od razu sprawdza odpowiedź i pokazuje poprawną nazwę, a struktury, które sprawiają Ci trudność,
-wracają częściej. Do nauki jest prawie 1400 struktur w pięciu działach:
+wracają częściej. Do nauki jest ponad 1500 struktur w pięciu działach:
 **Kości** (osteologia), **Więzadła** (syndesmologia), **Mięśnie** (miologia), **Nerwy i naczynia**
 (tętnice, żyły i nerwy obwodowe) oraz **Narządy** (splanchnologia, mózgowie, rdzeń kręgowy, oko i ucho).
 
@@ -30,7 +31,8 @@ Przy pierwszym wejściu krótki samouczek pokazuje po kolei, gdzie co jest. Przy
 
 ## Tryby nauki
 
-- **Start** — strona na wejście: dzisiejsze odpowiedzi i seria dni nauki, przycisk „Kontynuuj” do ostatniego trybu,
+- **Start** — strona na wejście: **plan do kolokwium** (podajesz datę i materiał, a Nomina codziennie pokazuje porcję na dziś),
+  dzisiejsze odpowiedzi i seria dni nauki, przycisk „Kontynuuj” do ostatniego trybu,
   **pytanie dnia** w każdym dziale (to samo dla wszystkich), powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości.
   Na stronie internetowej Start pokazuje też **Całą Nominę**: ile odpowiedzi padło od początku u wszystkich osób z kontem,
   ile dziś i w ostatnich 14 dniach, ile jest kont, opanowanych struktur i rozegranych pojedynków.
@@ -39,7 +41,8 @@ Przy pierwszym wejściu krótki samouczek pokazuje po kolei, gdzie co jest. Przy
   co zaopatruje lub unerwia, co przechodzi przez otwór — z czterema odpowiedziami do wyboru.
   W „Zakresie” można wybrać **okolicę ciała** (np. głowę) i zaznaczyć, które działy wchodzą do rundy: kości, mięśnie,
   nerwy, więzadła, naczynia, narządy.
-- **Kolokwium** — próbne stanowiska na czas, a na końcu wynik i omówienie błędów; można dodać pytanie dodatkowe
+  Po pomyłce rycina pokazuje dwie szpilki: pytaną strukturę i tę, którą wpisano.
+- **Kolokwium** — próbne stanowiska na czas, z gotowym zestawem „Jak na sali”, a na końcu wynik i omówienie błędów; można dodać pytanie dodatkowe
   na każdym stanowisku (osobny wynik).
 - **Atlas** — przy pierwszym wejściu do działu zaczyna się od **spisu**: każda kość, staw i grupa mięśni to karta z miniaturą,
   liczbą rycin i struktur, ułożona według okolic ciała, z wyszukiwarką. Przycisk **Spis grup** nad ryciną prowadzi
@@ -49,15 +52,23 @@ Przy pierwszym wejściu krótki samouczek pokazuje po kolei, gdzie co jest. Przy
   rycinami tej struktury. Ryciny i zdjęcia można **powiększać** (do 800%) i przesuwać, oglądać na **pełnym ekranie**,
   przechodzić **po kolei** jak fiszki (z ukrytymi nazwami najpierw zgadujesz) i podświetlać szukane struktury
   (np. wszystkie kolce na miednicy). Na komputerze działają skróty: strzałki, Shift ze strzałką, + i −, F i H.
-  Przycisk **3D** otwiera **model 3D** szkieletu i mięśni: obracasz go palcem albo myszą, klikasz kość lub mięsień
-  i widzisz nazwę, zdejmujesz kolejne warstwy mięśni, a w trybach **„Wskaż kość”** i **„Wskaż mięsień”** Nomina
-  podaje nazwę, a Ty wskazujesz ją na modelu.
-- **Trening** — trzy ćwiczenia w jednym miejscu:
+  Karta struktury mówi też, **skąd wzięła się nazwa**, z czym się ją myli i jak ją zapamiętać, a pod spodem jest miejsce
+  na **własną notatkę**. **Słowniczek łaciny** tłumaczy blisko 900 słów, z których składają się nazwy.
+  Przycisk **3D** otwiera **model 3D** szkieletu, mięśni i narządów z mózgiem i dużymi naczyniami: obracasz go palcem albo myszą,
+  klikasz część i widzisz nazwę, zdejmujesz warstwy mięśni, **rozkładasz model na części** albo **przecinasz go** w trzech
+  płaszczyznach. W trybie „Wskaż…” Nomina podaje nazwę, a Ty wskazujesz ją na modelu.
+- **Trening** — osiem ćwiczeń w jednym spisie:
   - **Struktury**: do której kości, stawu lub grupy mięśni należy dana nazwa;
-  - **Mięśnie**: przyczepy, czynność i unerwienie 160 mięśni, także na odwrót („które z tych mięśni unerwia nerw pachowy?”),
-    oraz tabela wszystkich mięśni, w której zakrywasz kolumny i odsłaniasz pola po kolei;
-  - **Przypadki**: 148 krótkich zagadek klinicznych, a po odpowiedzi wyjaśnienie i rycina.
-- **Postępy** — co już umiesz, co trzeba powtórzyć, kalendarz nauki z ostatnich miesięcy, historia kolokwiów i seria dni nauki.
+  - **Mięśnie**: przyczepy, czynność i unerwienie, także na odwrót („które z tych mięśni unerwia nerw pachowy?”),
+    oraz tabela, w której zakrywasz kolumny i odsłaniasz pola po kolei;
+  - **Przypadki**: 296 krótkich zagadek klinicznych, a po odpowiedzi wyjaśnienie i rycina;
+  - **Nerwy i naczynia**: skąd odchodzą, co unerwiają albo zaopatrują i co daje uszkodzenie, a do tego 24 drzewa gałęzi;
+  - **Otwory i przestrzenie**: co przechodzi przez otwór, co leży w dole i gdzie są granice;
+  - **Drogi**: układasz po kolei trasę krwi, impulsu, łez albo płynu mózgowo-rdzeniowego;
+  - **Ściągi**: 68 tabel do powtórki, z zakrywaniem kolumn i sprawdzianem;
+  - **Fiszki**: ryciny, źródłosłów, skróty pamięciowe i mięśnie, z powtórkami w dniach, które wybiera Nomina.
+- **Postępy** — co już umiesz, dziesięć najsłabszych struktur, co trzeba powtórzyć, kalendarz nauki z ostatnich miesięcy, historia kolokwiów,
+  wyniki ćwiczeń i seria dni nauki.
   Struktury oznaczone **gwiazdką** (w Szpilkach i w Atlasie) czekają tu w sekcji **Zapisane** z przyciskiem „Ćwicz zapisane”.
 
 **Szybkie szukanie** (lupa w nagłówku, na komputerze także Ctrl K albo /) przeszukuje wszystkie pięć działów naraz —
@@ -93,6 +104,25 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 - Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
 ## Co nowego
+
+**5.0.0**
+- **Trening ma osiem ćwiczeń**: do struktur, mięśni i przypadków doszły Nerwy i naczynia, Otwory i przestrzenie, Drogi, Ściągi
+  i Fiszki. Wchodzi się przez spis ćwiczeń, a zaczęta runda czeka na powrót.
+- **Fiszki z powtórkami**: karta z ryciną, źródłosłowem, skrótem pamięciowym albo mięśniem. Odwracasz ją i oceniasz,
+  jak poszło, a Nomina sama wybiera dzień powtórki.
+- **Plan do kolokwium**: na Starcie podajesz datę i materiał, a Nomina dzieli go na dni.
+- **Narządy w 3D**: serce, mózg, płuca, brzuch, nerki i duże naczynia. Każdy model można rozłożyć na części albo przeciąć.
+- **Atlas z kartą struktury**: skąd wzięła się nazwa, z czym się ją myli, jak ją zapamiętać i miejsce na własną notatkę.
+  Jest też słowniczek łaciny.
+- **Szpilki tłumaczą pomyłkę**: dwie szpilki na rycinie i zaznaczone litery, które się nie zgadzają.
+- **Odpowiedź po swojemu**: zaliczane są skróty (proc., for., tub., n., sup.), pełne słowa, inna kolejność przymiotników i setki dodatkowych nazw.
+- **Kolokwium „Jak na sali”** jednym kliknięciem i porównanie z poprzednimi wynikami.
+- **Nauka bez internetu**: pobrane działy działają także bez zasięgu, na przykład w prosektorium.
+- **Karta do druku**: rycina z numerami i pustymi liniami na nazwy, a klucz na osobnej stronie.
+- **Postępy**: dziesięć najsłabszych struktur z ryciną, kalendarz nauki z opisem dni i wyniki wszystkich ćwiczeń.
+- **25 nowych rycin**, w tym przekroje poprzeczne i układ chłonny oraz 17 zdjęć rentgenowskich i przekrój MR mózgu ze szpilkami.
+- **Dwa razy więcej przypadków klinicznych**: jest ich 296.
+- **Opisy sprawdzone od nowa** we wszystkich działach. Setki krótkich wpisów mają teraz pełny opis, a pomyłki są poprawione.
 
 **4.3.0**
 - **Struktury to teraz Trening**: w jednej zakładce są trzy ćwiczenia, które wybierasz przyciskami u góry.
@@ -442,10 +472,14 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Pictures_by_Anatomist90), licencja
   [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Podpisy, strzałki i numery usunięte, zdjęcia przycięte
   i zmniejszone; zmienione zdjęcia udostępniane są na tej samej licencji (CC BY-SA 3.0).
+- **Zdjęcia rentgenowskie i MR** — Wikimedia Commons, przycięte i zmniejszone, szpilki dodane; zmienione zdjęcia na licencjach CC BY-SA
+  udostępniane są na tych samych licencjach. Dział Radiologii, UC San Diego Health (domena publiczna): [RTG miednicy, projekcja przednio-tylna](https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_an_18_year_old_male_-_case_1_-_anteroposterior.jpg), [RTG kręgosłupa szyjnego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_the_cervical_spine_of_a_20_year_old_male_-_lateral.jpg), [RTG zęba kręgu obrotowego, projekcja przez otwarte usta](https://commons.wikimedia.org/wiki/File:X-ray_of_the_cervical_spine_of_an_20_year_old_male_-_odontoid,_case_2.jpg); Mikael Häggström (CC0): [RTG ręki lewej, projekcja grzbietowo-dłoniowa](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg), [RTG nadgarstka lewego, projekcja grzbietowo-dłoniowa](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection_(crop).jpg), [RTG nadgarstka lewego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection_(crop).jpg), [RTG łokcia lewego, projekcja skośna wewnętrzna (30°)](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_30_degrees_internal_oblique_projection.jpg), [RTG łokcia lewego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg), [RTG barku prawego, projekcja przednio-tylna na szparę stawu ramiennego](https://commons.wikimedia.org/wiki/File:Anteroposterior_glenoid_(Grashey_view)_X-ray_of_a_normal_shoulder.jpg), [RTG kolana prawego, projekcja przednio-tylna (AP)](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg), [RTG kolana prawego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg), [RTG stawu skokowego, projekcja przednio-tylna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg), [RTG stawu skokowego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg), [RTG stopy prawej, projekcja grzbietowo-podeszwowa](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg), [RTG stopy prawej, projekcja boczna w obciążeniu](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg), [RTG klatki piersiowej, projekcja tylno-przednia (PA)](https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg), [RTG klatki piersiowej, projekcja boczna](https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg); everyone's idle (CC BY-SA 2.0): [MR głowy, przekrój strzałkowy tuż obok linii pośrodkowej](https://commons.wikimedia.org/wiki/File:MRI_brain_sagittal_section.jpg).
 - **Szkielet 3D** — model BodyParts3D, © The Database Center for Life Science, licencja
   [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en), w wersji uproszczonej przez projekt
   [OrganUI skeleton-3d](https://github.com/organui/skeleton-3d). Siatki skompresowane, nazwy łacińskie i polskie dodane;
   zmieniony model udostępniany jest na tej samej licencji. Wyświetla go biblioteka [three.js](https://threejs.org) (MIT).
+- **Narządy, mózg i naczynia 3D** — ten sam model i to samo źródło co niżej; siatki uproszczone i pokolorowane, nazwy i podział
+  na części dodane.
 - **Mięśnie 3D** — ten sam model BodyParts3D, © The Database Center for Life Science, licencja
   [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en), pliki STL z repozytorium
   [Kevin-Mattheus-Moerman/BodyParts3D](https://github.com/Kevin-Mattheus-Moerman/BodyParts3D). Siatki uproszczone
