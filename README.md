@@ -7,7 +7,7 @@
 
 # Nomina
 
-**Nauka anatomii do kolokwium — kości, więzadła, mięśnie, nerwy, naczynia i narządy po łacinie, po polsku i po angielsku.**
+**Nauka anatomii do kolokwium — kości, więzadła, mięśnie, nerwy, naczynia, narządy i histologia po łacinie, po polsku i po angielsku.**
 Stworzone przez **Poziomka Studio**.
 
 ### [Otwórz Nominę →](https://nominaanatomia.pl/)
@@ -22,9 +22,10 @@ pojawi się tam z ikoną logo.
 Na rycinie albo na zdjęciu prawdziwego preparatu pojawia się szpilka, a Ty podajesz nazwę wskazanej struktury — po łacinie, po polsku albo po angielsku
 (możesz wybrać jeden język albo parę: łacina i polski, polski i angielski).
 Nomina od razu sprawdza odpowiedź i pokazuje poprawną nazwę, a struktury, które sprawiają Ci trudność,
-wracają częściej. Do nauki jest ponad 1500 struktur w pięciu działach:
+wracają częściej. Do nauki jest ponad 2000 struktur w sześciu działach:
 **Kości** (osteologia), **Więzadła** (syndesmologia), **Mięśnie** (miologia), **Nerwy i naczynia**
-(tętnice, żyły i nerwy obwodowe) oraz **Narządy** (splanchnologia, mózgowie, rdzeń kręgowy, oko i ucho).
+(tętnice, żyły i nerwy obwodowe), **Narządy** (splanchnologia, narządy płciowe, otrzewna, mózgowie, rdzeń kręgowy, oko i ucho)
+oraz **Histologia** (tkanki i narządy pod mikroskopem).
 
 Przy pierwszym wejściu krótki samouczek pokazuje po kolei, gdzie co jest. Przycisk „Samouczek” obok „Wyglądu”
 (na telefonie link „samouczek” na dole strony) objaśnia opcje zakładki, w której akurat jesteś.
@@ -33,7 +34,8 @@ Przy pierwszym wejściu krótki samouczek pokazuje po kolei, gdzie co jest. Przy
 
 - **Start** — strona na wejście: **plan do kolokwium** (podajesz datę i materiał, a Nomina codziennie pokazuje porcję na dziś),
   dzisiejsze odpowiedzi i seria dni nauki, przycisk „Kontynuuj” do ostatniego trybu,
-  **pytanie dnia** w każdym dziale (to samo dla wszystkich), powtórki na dziś, postęp w dziale, ostatnie kolokwium i nowości.
+  **pytanie dnia** w każdym dziale (to samo dla wszystkich), powtórki na dziś, **wyzwanie tygodnia** z trzema zadaniami,
+  postęp w dziale, ostatnie kolokwium i nowości.
   Na stronie internetowej Start pokazuje też **Całą Nominę**: ile odpowiedzi padło od początku u wszystkich osób z kontem,
   ile dziś i w ostatnich 14 dniach, ile jest kont, opanowanych struktur i rozegranych pojedynków.
 - **Szpilki** — rozpoznawanie struktur: wpisujesz nazwę, wybierasz z czterech odpowiedzi albo wskazujesz szpilkę na rycinie.
@@ -61,21 +63,21 @@ Przy pierwszym wejściu krótki samouczek pokazuje po kolei, gdzie co jest. Przy
   - **Struktury**: do której kości, stawu lub grupy mięśni należy dana nazwa;
   - **Mięśnie**: przyczepy, czynność i unerwienie, także na odwrót („które z tych mięśni unerwia nerw pachowy?”),
     oraz tabela, w której zakrywasz kolumny i odsłaniasz pola po kolei;
-  - **Przypadki**: 296 krótkich zagadek klinicznych, a po odpowiedzi wyjaśnienie i rycina;
+  - **Przypadki**: 331 krótkich zagadek klinicznych, a po odpowiedzi wyjaśnienie i rycina;
   - **Nerwy i naczynia**: skąd odchodzą, co unerwiają albo zaopatrują i co daje uszkodzenie, a do tego 24 drzewa gałęzi;
   - **Otwory i przestrzenie**: co przechodzi przez otwór, co leży w dole i gdzie są granice;
   - **Drogi**: układasz po kolei trasę krwi, impulsu, łez albo płynu mózgowo-rdzeniowego;
-  - **Ściągi**: 68 tabel do powtórki, z zakrywaniem kolumn i sprawdzianem;
+  - **Ściągi**: 75 tabel do powtórki, z zakrywaniem kolumn i sprawdzianem;
   - **Fiszki**: ryciny, źródłosłów, skróty pamięciowe i mięśnie, z powtórkami w dniach, które wybiera Nomina.
 - **Postępy** — co już umiesz, dziesięć najsłabszych struktur, co trzeba powtórzyć, kalendarz nauki z ostatnich miesięcy, historia kolokwiów,
-  wyniki ćwiczeń i seria dni nauki.
+  wyniki ćwiczeń i seria dni nauki. Są tu też **odznaki** za działy, okolice ciała i regularną naukę, każda w trzech stopniach.
   Struktury oznaczone **gwiazdką** (w Szpilkach i w Atlasie) czekają tu w sekcji **Zapisane** z przyciskiem „Ćwicz zapisane”.
 
-**Szybkie szukanie** (lupa w nagłówku, na komputerze także Ctrl K albo /) przeszukuje wszystkie pięć działów naraz —
+**Szybkie szukanie** (lupa w nagłówku, na komputerze także Ctrl K albo /) przeszukuje wszystkie sześć działów naraz —
 po łacinie, po polsku i po angielsku — i otwiera wynik w Atlasie. Klawisz **?** pokazuje listę skrótów klawiszowych.
 
-W każdym dziale jest przełącznik **Ryciny | Zdjęcia** (w Szpilkach, Kolokwium i Atlasie): pytania z rycin albo ze zdjęć
-prawdziwych kości i preparatów. Postępy są wspólne — ta sama struktura na rycinie i na zdjęciu to jedna pozycja.
+W działach anatomicznych jest przełącznik **Ryciny | Zdjęcia** (w Szpilkach, Kolokwium i Atlasie): pytania z rycin albo ze zdjęć
+prawdziwych kości i preparatów. Histologia ma same preparaty mikroskopowe. Postępy są wspólne — ta sama struktura na rycinie i na zdjęciu to jedna pozycja.
 
 Przycisk **Wygląd** (na komputerze na dole paska bocznego, na telefonie ikona palety u góry): jasny albo ciemny motyw, jeden z ośmiu **stylów**
 (Kolor działu, Grafit, Stary atlas, Zielnik, Granat, Wino, Biel i czerń, Wysoki kontrast), kolor każdego działu (także własny),
@@ -104,6 +106,25 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 - Pełne zasady — kto odpowiada za dane, komu są powierzane, Twoje prawa i regulamin — znajdziesz w aplikacji: [**Prywatność i regulamin**](https://nominaanatomia.pl/#prywatnosc) (link także w stopce).
 
 ## Co nowego
+
+**5.2.0**
+- **Nowy dział: Histologia**: 64 preparaty tkanek i narządów pod mikroskopem, 148 struktur ze szpilką i 35 kolejnych do ćwiczenia
+  w Treningu. Każda ma nazwę po łacinie, po polsku i po angielsku oraz opis.
+- **Odznaki**: przypinki z rycinami za opanowane działy, okolice ciała i dni nauki, każda w trzech stopniach.
+- **Wyzwanie tygodnia**: trzy zadania na Starcie, od poniedziałku do niedzieli.
+- **Kolejne ryciny**: przewód piersiowy, węzły chłonne miednicy, gardło otwarte od tyłu oraz mięśnie międzykostne ręki i stopy.
+- **Źródło pod każdą ryciną**: w Atlasie, Szpilkach i Kolokwium widać, skąd pochodzi obraz i na jakiej jest licencji.
+
+**5.1.0**
+- **Brakujące tematy**: zatoki opony twardej, mięśnie gałki ocznej, mięśnie języka i gardła, narządy płciowe żeńskie i męskie
+  oraz otrzewna. To 29 nowych rycin i 254 nowe struktury z opisami.
+- **Trening do nowych tematów**: 35 nowych przypadków klinicznych, 7 ściąg (między innymi zatoka jamista, powrózek nasienny
+  i zachyłki otrzewnej) i pytania o mięśnie gałki ocznej, języka i gardła.
+- **Czystsze ryciny serca**: sześć rycin ma poprawiony rysunek w miejscach, gdzie wcześniej były drukowane podpisy.
+- **Szpilki podpowiadają, czego brakuje**: przy pustym polu Nomina najpierw o tym mówi, a ocenia dopiero przy drugim „Sprawdź”.
+- **Telefon**: rycina, pola i przyciski mieszczą się razem na ekranie, a przycisk Wstecz wraca z ryciny do spisu Atlasu.
+- **Szybszy Trening**: następne pytanie jest od razu na górze ekranu, a Otwory i Drogi rozwiążesz samą klawiaturą.
+- **Wyszukiwarka** stawia dokładną nazwę na początku listy.
 
 **5.0.0**
 - **Trening ma osiem ćwiczeń**: do struktur, mięśni i przypadków doszły Nerwy i naczynia, Otwory i przestrzenie, Drogi, Ściągi
@@ -472,6 +493,10 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Pictures_by_Anatomist90), licencja
   [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Podpisy, strzałki i numery usunięte, zdjęcia przycięte
   i zmniejszone; zmienione zdjęcia udostępniane są na tej samej licencji (CC BY-SA 3.0).
+- **Preparaty histologiczne** — 60 obrazów projektu GTEx (barwienie H&E) z NCI Imaging Data Commons,
+  [doi.org/10.5281/zenodo.11099099](https://doi.org/10.5281/zenodo.11099099), licencja
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); kadry wybrane i zmniejszone, szpilki dodane.
+  Szlif kości i trzy inne preparaty: Berkshire Community College Bioscience Image Library, przez Wikimedia Commons, licencja CC0.
 - **Zdjęcia rentgenowskie i MR** — Wikimedia Commons, przycięte i zmniejszone, szpilki dodane; zmienione zdjęcia na licencjach CC BY-SA
   udostępniane są na tych samych licencjach. Dział Radiologii, UC San Diego Health (domena publiczna): [RTG miednicy, projekcja przednio-tylna](https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_an_18_year_old_male_-_case_1_-_anteroposterior.jpg), [RTG kręgosłupa szyjnego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_the_cervical_spine_of_a_20_year_old_male_-_lateral.jpg), [RTG zęba kręgu obrotowego, projekcja przez otwarte usta](https://commons.wikimedia.org/wiki/File:X-ray_of_the_cervical_spine_of_an_20_year_old_male_-_odontoid,_case_2.jpg); Mikael Häggström (CC0): [RTG ręki lewej, projekcja grzbietowo-dłoniowa](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg), [RTG nadgarstka lewego, projekcja grzbietowo-dłoniowa](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection_(crop).jpg), [RTG nadgarstka lewego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_lateral_projection_(crop).jpg), [RTG łokcia lewego, projekcja skośna wewnętrzna (30°)](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_30_degrees_internal_oblique_projection.jpg), [RTG łokcia lewego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg), [RTG barku prawego, projekcja przednio-tylna na szparę stawu ramiennego](https://commons.wikimedia.org/wiki/File:Anteroposterior_glenoid_(Grashey_view)_X-ray_of_a_normal_shoulder.jpg), [RTG kolana prawego, projekcja przednio-tylna (AP)](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg), [RTG kolana prawego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg), [RTG stawu skokowego, projekcja przednio-tylna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg), [RTG stawu skokowego, projekcja boczna](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg), [RTG stopy prawej, projekcja grzbietowo-podeszwowa](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg), [RTG stopy prawej, projekcja boczna w obciążeniu](https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg), [RTG klatki piersiowej, projekcja tylno-przednia (PA)](https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg), [RTG klatki piersiowej, projekcja boczna](https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg); everyone's idle (CC BY-SA 2.0): [MR głowy, przekrój strzałkowy tuż obok linii pośrodkowej](https://commons.wikimedia.org/wiki/File:MRI_brain_sagittal_section.jpg).
 - **Szkielet 3D** — model BodyParts3D, © The Database Center for Life Science, licencja
