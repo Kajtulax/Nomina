@@ -107,11 +107,6 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 
 ## Co nowego
 
-**5.3.1**
-- **Ryciny pokolorowane od nowa**: prawie 200 rycin ma kolor nałożony osobno na każdą strukturę, aż do jej konturu. Mięsień,
-  ścięgno, więzadło, chrząstka, narząd, naczynie i nerw odróżniają się na pierwszy rzut oka.
-- **Ikony, odznaki i okładki z nowych rycin**: te same kolory w całej aplikacji. Szpilki zostały na swoich miejscach.
-
 **5.3.0**
 - **Wszystkie ryciny w nowej jakości**: 267 rycin ma wyższą rozdzielczość i biały papier bez szarego tła i plam.
 - **Jedne kolory w całej Nominie**: kość kremowa, mięsień czerwony, tętnica karminowa, żyła niebieska, nerw żółty. Przekroje
