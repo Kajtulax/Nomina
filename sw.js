@@ -3,7 +3,7 @@
 // Gdy rycina zmieni się pod tą samą nazwą pliku, podnieś numer w IMG (i w siec.js), a poprzedni numer wpisz w STARE:
 // stare obrazy zostają jako zapas na czas bez internetu i znikają, gdy nowe się pobiorą.
 // Konta (Supabase) nigdy nie przechodzą przez pamięć.
-const APP = 'nomina-app-1', IMG = 'nomina-img-2', STARE = 'nomina-img-1', EXT = 'nomina-ext-1', MOJE = [APP, IMG, STARE, EXT];
+const APP = 'nomina-app-1', IMG = 'nomina-img-3', STARE = 'nomina-img-2', EXT = 'nomina-ext-1', MOJE = [APP, IMG, STARE, EXT];
 const START = ['./', 'opisy.json', 'dodatki.json', 'config.js', 'manifest.webmanifest'];
 const TYDZIEN = 7 * 864e5, CZEKAJ = 4000;
 const BRAK = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><g fill="none" stroke="#6b7280" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="340" y="196" width="120" height="96" rx="10"/><path d="M352 276l30-34 24 24 18-18 24 28M320 312l160-136"/></g><text x="400" y="364" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" fill="#4b5563">Ta rycina nie jest pobrana</text><text x="400" y="402" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" fill="#4b5563">Pokaże się, gdy wróci internet</text></svg>';
