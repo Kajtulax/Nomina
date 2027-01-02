@@ -107,6 +107,13 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 
 ## Co nowego
 
+**5.3.0**
+- **Wszystkie ryciny w nowej jakości**: 267 rycin ma wyższą rozdzielczość i biały papier bez szarego tła i plam.
+- **Jedne kolory w całej Nominie**: kość kremowa, mięsień czerwony, tętnica karminowa, żyła niebieska, nerw żółty. Przekroje
+  poprzeczne i szare dotąd narządy też mają kolory.
+- **Kości z nowym światłem**: ryciny z modelu 3D powstały od nowa w tym samym ujęciu, więc szpilki zostały na swoich miejscach.
+- **Bez resztek starych podpisów**: z rycin Graya zniknęły angielskie słowa, litery i linie, które zostały po druku.
+
 **5.2.0**
 - **Nowy dział: Histologia**: 64 preparaty tkanek i narządów pod mikroskopem, 148 struktur ze szpilką i 35 kolejnych do ćwiczenia
   w Treningu. Każda ma nazwę po łacinie, po polsku i po angielsku oraz opis.
@@ -475,16 +482,15 @@ Konto założysz w zakładce **Konto** (na telefonie: ikonka postaci u góry, ob
 
 ## Ryciny i licencje
 
-- **Ryciny kości** (poza rycinami podpisanymi w aplikacji jako „rycina Graya”) — BodyParts3D / Anatomography,
+- **Ryciny kości** (poza rycinami podpisanymi w aplikacji jako „rycina Graya”) — model BodyParts3D,
   © The Database Center for Life Science, licencja
-  [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en), przez
-  [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Anatomography).
-  Ryciny przycięte, część przebarwiona, część wyostrzona na podstawie oryginałów w wyższej rozdzielczości albo powiększona;
-  zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
+  [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Widoki, światło i kolory ustawione dla Nominy
+  w programie Blender; zmienione ryciny udostępniane są na tej samej licencji (CC BY-SA 2.1 JP).
 - **Ryciny Graya** — wszystkie ryciny więzadeł, mięśni, nerwów i naczyń oraz ryciny kości podpisane „rycina Graya”:
   H. Gray, *Anatomy of the Human Body* (1918), domena publiczna, przez
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates).
-  Oryginalne podpisy usunięte, ryciny przycięte i powiększone.
+  Oryginalne podpisy usunięte, ryciny przycięte, powiększone programem [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)
+  (licencja BSD-3-Clause), oczyszczone i pokolorowane.
 - **Zdjęcia kości** — MAKY.OREL, zbiory antropologiczne Wydziału Pedagogicznego Uniwersytetu Karola w Pradze, przez
   [Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:ListFiles/MAKY.OREL); licencja CC0, a trzy zdjęcia czaszki
   (od przodu, od dołu i podstawa od wewnątrz) [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
